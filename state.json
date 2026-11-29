@@ -119,7 +119,8 @@
       "https://leibal.com/interiors/minimalist-house/",
       "https://leibal.com/architecture/boskavel/",
       "https://leibal.com/interiors/auf-dem-hummel/",
-      "https://leibal.com/interiors/mn-house/"
+      "https://leibal.com/interiors/mn-house/",
+      "https://leibal.com/interiors/villa-in-la-croix-valmer/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -528,7 +529,8 @@
       "https://leibal.com/interiors/house-fc/",
       "https://leibal.com/interiors/norm-residence-2/",
       "https://leibal.com/interiors/five-into-one/",
-      "https://leibal.com/interiors/mn-house/"
+      "https://leibal.com/interiors/mn-house/",
+      "https://leibal.com/interiors/villa-in-la-croix-valmer/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1090,7 +1092,8 @@
       "https://www.archdaily.com/998930/jr-house-gilda-meirelles-arquitetura",
       "https://www.archdaily.com/1041033/kripanilay-farmhouse-habitart-architecture-studio",
       "https://www.archdaily.com/1174331/cipo-house-kikacamasmie-plus-arq-plus-daniel-fromer",
-      "https://www.archdaily.com/1040396/house-17-jb-luiz-volpato-arquitetura"
+      "https://www.archdaily.com/1040396/house-17-jb-luiz-volpato-arquitetura",
+      "https://www.archdaily.com/998681/villa-m-delugan-meissl-associated-architects"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040970/house-in-karuizawa-nao-architects-office-plus-studio-hashimura",
@@ -2128,7 +2131,7 @@
       "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra",
       "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates"
     ],
-    "archive_page": 286
+    "archive_page": 287
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2655,10 +2658,10 @@
       "https://www.dezeen.com/2026/06/16/lorcan-oherlihy-obituary/",
       "https://www.dezeen.com/2026/06/17/kings-birthday-honours-2026/",
       "https://www.dezeen.com/2026/06/17/anthill-house-kaushal-tatiya-architects/",
-      "https://www.dezeen.com/2026/06/17/gaudi-centenary-impact/"
+      "https://www.dezeen.com/2026/06/17/gaudi-centenary-impact/",
+      "https://www.dezeen.com/2026/06/17/springsteen-center-american-music-cookfox-new-jersey/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/17/springsteen-center-american-music-cookfox-new-jersey/",
       "https://www.dezeen.com/2026/06/18/zha-songshan-lake-exhibition-and-performance-centre-china/",
       "https://www.dezeen.com/2026/06/18/hotel-attraction-renders-gaudi-centenary/",
       "https://www.dezeen.com/2026/06/18/dormition-cathedral-kyiv-russian-attacks/",
@@ -4067,10 +4070,10 @@
       "https://landezine.com/brutogolf/",
       "https://landezine.com/nowadays/",
       "https://landezine.com/elinor-ostrom-park-by-uniola/",
-      "https://landezine.com/forest-path-in-the-roques-blanques-cemetery-in-the-collserola-natural-park-by-batlleiroig/"
+      "https://landezine.com/forest-path-in-the-roques-blanques-cemetery-in-the-collserola-natural-park-by-batlleiroig/",
+      "https://landezine.com/miramondo-outdoor-furniture-mayfield/"
     ],
     "queue_new": [
-      "https://landezine.com/miramondo-outdoor-furniture-mayfield/",
       "https://landezine.com/plaine-de-plainpalais-by-atelier-descombes-rampini/",
       "https://landezine.com/lila-2020-gironas-shores-by-emf/",
       "https://landezine.com/steno-diabetes-center-copenhagen-by-sted/",
@@ -4354,7 +4357,9 @@
       "https://landezine.com/gatton-park-on-the-town-branch-by-sasaki/",
       "https://landezine.com/finestrelles-planning-in-esplugues-de-llobregat-by-batlleiroig/",
       "https://landezine.com/104-abu-dhabi-neighbourhood-parks-by-sla/",
-      "https://landezine.com/university-of-new-mexico-smith-plaza-by-surfacedesign/"
+      "https://landezine.com/university-of-new-mexico-smith-plaza-by-surfacedesign/",
+      "https://landezine.com/departure-into-the-landscape-by-100landschaftsarchitektur/",
+      "https://landezine.com/parco-della-pace-by-pan-associati-and-emf-estudi-marti-franch/"
     ],
     "archive_page": 265
   },
