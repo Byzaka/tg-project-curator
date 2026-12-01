@@ -533,7 +533,8 @@
       "https://leibal.com/interiors/mn-house/",
       "https://leibal.com/interiors/villa-in-la-croix-valmer/",
       "https://leibal.com/interiors/pine-house/",
-      "https://leibal.com/interiors/bellwoods-residence/"
+      "https://leibal.com/interiors/bellwoods-residence/",
+      "https://leibal.com/interiors/stepwell-house/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1098,7 +1099,8 @@
       "https://www.archdaily.com/1040396/house-17-jb-luiz-volpato-arquitetura",
       "https://www.archdaily.com/998681/villa-m-delugan-meissl-associated-architects",
       "https://www.archdaily.com/998224/intersection-house-luc-spits-architecture",
-      "https://www.archdaily.com/1040970/house-in-karuizawa-nao-architects-office-plus-studio-hashimura"
+      "https://www.archdaily.com/1040970/house-in-karuizawa-nao-architects-office-plus-studio-hashimura",
+      "https://www.archdaily.com/998426/house-of-mdm-sc-jl-architects-plus-lst-architects-plus-spatial-anatomy"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040900/the-terrace-house-sos-architects",
@@ -2140,9 +2142,14 @@
       "https://www.archdaily.com/1189426/invernada-house-roberto-brotero-arquitetura-roberto-brotero-arquitetura",
       "https://www.archdaily.com/1189469/cipres-de-agua-house-joaquin-soffia-vega-arquitectura-joaquin-soffia-vega-arquitectura",
       "https://www.archdaily.com/991514/zvonica-house-gmb",
-      "https://www.archdaily.com/1189258/sotarra-house-forarquitectura-forarquitectura"
+      "https://www.archdaily.com/1189258/sotarra-house-forarquitectura-forarquitectura",
+      "https://www.archdaily.com/1189426/invernada-house-roberto-brotero-arquitetura",
+      "https://www.archdaily.com/1189438/chambord-les-erables-house-l-mccomber",
+      "https://www.archdaily.com/1189469/cipres-de-agua-house-joaquin-soffia-vega-arquitectura",
+      "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
+      "https://www.archdaily.com/1189382/s-house-bov-estudio"
     ],
-    "archive_page": 288
+    "archive_page": 289
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2672,10 +2679,10 @@
       "https://www.dezeen.com/2026/06/17/gaudi-centenary-impact/",
       "https://www.dezeen.com/2026/06/17/springsteen-center-american-music-cookfox-new-jersey/",
       "https://www.dezeen.com/2026/06/18/zha-songshan-lake-exhibition-and-performance-centre-china/",
-      "https://www.dezeen.com/2026/06/18/hotel-attraction-renders-gaudi-centenary/"
+      "https://www.dezeen.com/2026/06/18/hotel-attraction-renders-gaudi-centenary/",
+      "https://www.dezeen.com/2026/06/18/dormition-cathedral-kyiv-russian-attacks/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/18/dormition-cathedral-kyiv-russian-attacks/",
       "https://www.dezeen.com/2026/06/18/casa-vicens-antoni-gaudi-centenary/",
       "https://www.dezeen.com/2026/06/18/london-museum-stanton-williams-asif-khan-revealed/",
       "https://www.dezeen.com/2026/06/18/out-there-architecture-us-buildings-fly-over-book/",
@@ -3296,7 +3303,12 @@
       "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous/",
       "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/",
       "https://www.dezeen.com/2026/11/30/lagos-alexandria-africa-cities-sinking-research/",
-      "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/"
+      "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
+      "https://www.dezeen.com/2026/12/01/pablo-luna-interview-iris-van-herpen-20x20/",
+      "https://www.dezeen.com/2026/12/01/baillie-baillie-anordain-workshop/",
+      "https://www.dezeen.com/2026/12/01/dezeens-top-five-houses-of-november-2026/",
+      "https://www.dezeen.com/2026/12/01/hca-tangent-house-north-carolina/",
+      "https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/"
     ],
     "archive_page": 2
   },
@@ -3565,7 +3577,8 @@
       "https://www.dezeen.com/2026/11/24/raul-sanchez-architects-casa-de-las-lavanderas/",
       "https://www.dezeen.com/2026/11/24/mason-and-fifth-belsize-park/",
       "https://www.dezeen.com/2026/11/28/elastic-architects-theatrical-penthouse-delano-miami-beach/",
-      "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai/"
+      "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai/",
+      "https://www.dezeen.com/2026/12/01/cafe-ballet-bar-dalston-london-studio-popelo/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -4089,10 +4102,10 @@
       "https://landezine.com/forest-path-in-the-roques-blanques-cemetery-in-the-collserola-natural-park-by-batlleiroig/",
       "https://landezine.com/miramondo-outdoor-furniture-mayfield/",
       "https://landezine.com/plaine-de-plainpalais-by-atelier-descombes-rampini/",
-      "https://landezine.com/lila-2020-gironas-shores-by-emf/"
+      "https://landezine.com/lila-2020-gironas-shores-by-emf/",
+      "https://landezine.com/steno-diabetes-center-copenhagen-by-sted/"
     ],
     "queue_new": [
-      "https://landezine.com/steno-diabetes-center-copenhagen-by-sted/",
       "https://landezine.com/wala-open-air-facilities-by-gluck-landschaftsarchitektur/",
       "https://landezine.com/opens-tomorrow-governors-island-phase-2-the-hills-by-west-8/",
       "https://landezine.com/schalker-verein-by-planergruppe-oberhausen/",
