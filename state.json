@@ -121,9 +121,12 @@
       "https://leibal.com/interiors/auf-dem-hummel/",
       "https://leibal.com/interiors/mn-house/",
       "https://leibal.com/interiors/villa-in-la-croix-valmer/",
-      "https://leibal.com/interiors/bellwoods-residence/"
+      "https://leibal.com/interiors/bellwoods-residence/",
+      "https://leibal.com/interiors/nijl/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/casa-tossal/"
+    ],
     "archive_page": 2
   },
   "leibal_int": {
@@ -536,9 +539,12 @@
       "https://leibal.com/interiors/bellwoods-residence/",
       "https://leibal.com/interiors/stepwell-house/",
       "https://leibal.com/interiors/cam/",
-      "https://leibal.com/interiors/hidden-villa/"
+      "https://leibal.com/interiors/hidden-villa/",
+      "https://leibal.com/interiors/nijl/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/casa-tossal/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1104,7 +1110,8 @@
       "https://www.archdaily.com/1040970/house-in-karuizawa-nao-architects-office-plus-studio-hashimura",
       "https://www.archdaily.com/998426/house-of-mdm-sc-jl-architects-plus-lst-architects-plus-spatial-anatomy",
       "https://www.archdaily.com/1040900/the-terrace-house-sos-architects",
-      "https://www.archdaily.com/1040920/laruns-mesnil-architectures"
+      "https://www.archdaily.com/1040920/laruns-mesnil-architectures",
+      "https://www.archdaily.com/998222/bulbul-house-volume-matrix-studio"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040445/bersatu-house-estudio-d3b",
@@ -2158,9 +2165,14 @@
       "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
       "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
       "https://www.archdaily.com/1189660/mareas-homes-k10-studio",
-      "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten"
+      "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten",
+      "https://www.archdaily.com/1189271/the-long-house-plus-grain-store-soup-architects",
+      "https://www.archdaily.com/1189518/house-around-a-tree-prchitekci",
+      "https://www.archdaily.com/1189029/ad-classics-the-lovell-beach-house-rudolph-m-schindler",
+      "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
+      "https://www.archdaily.com/1189545/house-of-stepped-gardens-spaces-architects-at-ka"
     ],
-    "archive_page": 289
+    "archive_page": 290
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2693,10 +2705,10 @@
       "https://www.dezeen.com/2026/06/18/hotel-attraction-renders-gaudi-centenary/",
       "https://www.dezeen.com/2026/06/18/dormition-cathedral-kyiv-russian-attacks/",
       "https://www.dezeen.com/2026/06/18/casa-vicens-antoni-gaudi-centenary/",
-      "https://www.dezeen.com/2026/06/18/london-museum-stanton-williams-asif-khan-revealed/"
+      "https://www.dezeen.com/2026/06/18/london-museum-stanton-williams-asif-khan-revealed/",
+      "https://www.dezeen.com/2026/06/18/out-there-architecture-us-buildings-fly-over-book/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/18/out-there-architecture-us-buildings-fly-over-book/",
       "https://www.dezeen.com/2026/06/18/set-arquitectura-argentina-white-modular-house/",
       "https://www.dezeen.com/2026/06/18/zha-zaha-hadid-architects-rebrand-patrik-schumacher-dezeen-agenda/",
       "https://www.dezeen.com/2026/06/19/antoni-gaudi-iconic-buildings/",
@@ -3323,7 +3335,10 @@
       "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong/",
       "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens/",
       "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
-      "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/"
+      "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/",
+      "https://www.dezeen.com/2026/12/03/magnus-strom-ola-mattisson-pre-designed-homes/",
+      "https://www.dezeen.com/2026/12/03/hanh-nguyen-simon-sun-ho-chi-minh-city-house-vietnam/",
+      "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto/"
     ],
     "archive_page": 2
   },
@@ -4121,10 +4136,10 @@
       "https://landezine.com/lila-2020-gironas-shores-by-emf/",
       "https://landezine.com/steno-diabetes-center-copenhagen-by-sted/",
       "https://landezine.com/wala-open-air-facilities-by-gluck-landschaftsarchitektur/",
-      "https://landezine.com/opens-tomorrow-governors-island-phase-2-the-hills-by-west-8/"
+      "https://landezine.com/opens-tomorrow-governors-island-phase-2-the-hills-by-west-8/",
+      "https://landezine.com/schalker-verein-by-planergruppe-oberhausen/"
     ],
     "queue_new": [
-      "https://landezine.com/schalker-verein-by-planergruppe-oberhausen/",
       "https://landezine.com/zhang-jiang-ji-dian-gang-phase-4-west-block-by-dlc/",
       "https://landezine.com/urban-campus-lieven-amsterdam-by-bureau-bb/",
       "https://landezine.com/moses-bridge-by-road-architects/",
@@ -4406,7 +4421,10 @@
       "https://landezine.com/departure-into-the-landscape-by-100landschaftsarchitektur/",
       "https://landezine.com/parco-della-pace-by-pan-associati-and-emf-estudi-marti-franch/",
       "https://landezine.com/maltings-wynd-at-dundashill-by-rankinfraser-landscape-architecture/",
-      "https://landezine.com/bungarribee-park-and-playground-jmd-design/"
+      "https://landezine.com/bungarribee-park-and-playground-jmd-design/",
+      "https://landezine.com/dey-memorial-competition-a-memorial-to-those-killed-in-iran-in-january-2026/",
+      "https://landezine.com/bogle-architects-and-mvva-win-kuchajda-lake-competition-in-bratislava/",
+      "https://landezine.com/call-amsterdam-seeks-design-teams-for-oba-next-and-the-new-heart-of-kraaiennest/"
     ],
     "archive_page": 265
   },
