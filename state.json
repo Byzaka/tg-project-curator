@@ -122,11 +122,10 @@
       "https://leibal.com/interiors/mn-house/",
       "https://leibal.com/interiors/villa-in-la-croix-valmer/",
       "https://leibal.com/interiors/bellwoods-residence/",
-      "https://leibal.com/interiors/nijl/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/nijl/",
       "https://leibal.com/interiors/casa-tossal/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "leibal_int": {
@@ -540,11 +539,10 @@
       "https://leibal.com/interiors/stepwell-house/",
       "https://leibal.com/interiors/cam/",
       "https://leibal.com/interiors/hidden-villa/",
-      "https://leibal.com/interiors/nijl/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/nijl/",
       "https://leibal.com/interiors/casa-tossal/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1114,7 +1112,6 @@
       "https://www.archdaily.com/998222/bulbul-house-volume-matrix-studio"
     ],
     "queue_new": [
-      "https://www.archdaily.com/1040445/bersatu-house-estudio-d3b",
       "https://www.archdaily.com/1040994/stack-and-field-house-steffen-welsch-architects",
       "https://www.archdaily.com/1040883/bot-house-son-architecture",
       "https://www.archdaily.com/1040519/house-among-the-trees-wrzeszcz-architekci-plus-mode-lina",
@@ -2706,10 +2703,10 @@
       "https://www.dezeen.com/2026/06/18/dormition-cathedral-kyiv-russian-attacks/",
       "https://www.dezeen.com/2026/06/18/casa-vicens-antoni-gaudi-centenary/",
       "https://www.dezeen.com/2026/06/18/london-museum-stanton-williams-asif-khan-revealed/",
-      "https://www.dezeen.com/2026/06/18/out-there-architecture-us-buildings-fly-over-book/"
+      "https://www.dezeen.com/2026/06/18/out-there-architecture-us-buildings-fly-over-book/",
+      "https://www.dezeen.com/2026/06/18/set-arquitectura-argentina-white-modular-house/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/18/set-arquitectura-argentina-white-modular-house/",
       "https://www.dezeen.com/2026/06/18/zha-zaha-hadid-architects-rebrand-patrik-schumacher-dezeen-agenda/",
       "https://www.dezeen.com/2026/06/19/antoni-gaudi-iconic-buildings/",
       "https://www.dezeen.com/2026/06/19/james-turrell-as-seen-below-skyspace-aarhus-aros-museum/",
@@ -4137,10 +4134,10 @@
       "https://landezine.com/steno-diabetes-center-copenhagen-by-sted/",
       "https://landezine.com/wala-open-air-facilities-by-gluck-landschaftsarchitektur/",
       "https://landezine.com/opens-tomorrow-governors-island-phase-2-the-hills-by-west-8/",
-      "https://landezine.com/schalker-verein-by-planergruppe-oberhausen/"
+      "https://landezine.com/schalker-verein-by-planergruppe-oberhausen/",
+      "https://landezine.com/zhang-jiang-ji-dian-gang-phase-4-west-block-by-dlc/"
     ],
     "queue_new": [
-      "https://landezine.com/zhang-jiang-ji-dian-gang-phase-4-west-block-by-dlc/",
       "https://landezine.com/urban-campus-lieven-amsterdam-by-bureau-bb/",
       "https://landezine.com/moses-bridge-by-road-architects/",
       "https://landezine.com/schoneberger-sudgelande-park-by-odious/",
