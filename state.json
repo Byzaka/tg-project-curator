@@ -541,7 +541,8 @@
       "https://leibal.com/interiors/hidden-villa/",
       "https://leibal.com/interiors/nijl/",
       "https://leibal.com/interiors/casa-tossal/",
-      "https://leibal.com/interiors/fantastic-house-apartment/"
+      "https://leibal.com/interiors/fantastic-house-apartment/",
+      "https://leibal.com/interiors/screen-house/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1111,7 +1112,8 @@
       "https://www.archdaily.com/1040900/the-terrace-house-sos-architects",
       "https://www.archdaily.com/1040920/laruns-mesnil-architectures",
       "https://www.archdaily.com/998222/bulbul-house-volume-matrix-studio",
-      "https://www.archdaily.com/1040994/stack-and-field-house-steffen-welsch-architects"
+      "https://www.archdaily.com/1040994/stack-and-field-house-steffen-welsch-architects",
+      "https://www.archdaily.com/998155/house-with-four-roofs-denkkamer"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040883/bot-house-son-architecture",
@@ -2177,9 +2179,11 @@
       "https://www.archdaily.com/1189204/house-in-process-somaa",
       "https://www.archdaily.com/1189535/onchae-house-patio-livity",
       "https://www.archdaily.com/1189714/memel-city-arches",
-      "https://www.archdaily.com/1189563/sao-roque-house-tiago-wright-van-deursen-arquitetura"
+      "https://www.archdaily.com/1189563/sao-roque-house-tiago-wright-van-deursen-arquitetura",
+      "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
+      "https://www.archdaily.com/1189585/studio-4-gil-mello-arquitetura"
     ],
-    "archive_page": 290
+    "archive_page": 291
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2715,10 +2719,10 @@
       "https://www.dezeen.com/2026/06/18/london-museum-stanton-williams-asif-khan-revealed/",
       "https://www.dezeen.com/2026/06/18/out-there-architecture-us-buildings-fly-over-book/",
       "https://www.dezeen.com/2026/06/18/set-arquitectura-argentina-white-modular-house/",
-      "https://www.dezeen.com/2026/06/18/zha-zaha-hadid-architects-rebrand-patrik-schumacher-dezeen-agenda/"
+      "https://www.dezeen.com/2026/06/18/zha-zaha-hadid-architects-rebrand-patrik-schumacher-dezeen-agenda/",
+      "https://www.dezeen.com/2026/06/19/antoni-gaudi-iconic-buildings/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/19/antoni-gaudi-iconic-buildings/",
       "https://www.dezeen.com/2026/06/19/james-turrell-as-seen-below-skyspace-aarhus-aros-museum/",
       "https://www.dezeen.com/2026/06/19/herzog-de-meuron-titlis-tower-comments/",
       "https://www.dezeen.com/2026/06/19/alula-manara-space-observatory-heatherwick-studio-saudi-arabia/",
@@ -3619,9 +3623,12 @@
       "https://www.dezeen.com/2026/11/28/elastic-architects-theatrical-penthouse-delano-miami-beach/",
       "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai/",
       "https://www.dezeen.com/2026/12/01/cafe-ballet-bar-dalston-london-studio-popelo/",
-      "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup/"
+      "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup/",
+      "https://www.dezeen.com/2026/12/05/ian-schrager-public-west-hollywood-hotel/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/"
+    ],
     "archive_page": 2
   },
   "landezine_play": {
@@ -4149,10 +4156,10 @@
       "https://landezine.com/opens-tomorrow-governors-island-phase-2-the-hills-by-west-8/",
       "https://landezine.com/schalker-verein-by-planergruppe-oberhausen/",
       "https://landezine.com/zhang-jiang-ji-dian-gang-phase-4-west-block-by-dlc/",
-      "https://landezine.com/urban-campus-lieven-amsterdam-by-bureau-bb/"
+      "https://landezine.com/urban-campus-lieven-amsterdam-by-bureau-bb/",
+      "https://landezine.com/moses-bridge-by-road-architects/"
     ],
     "queue_new": [
-      "https://landezine.com/moses-bridge-by-road-architects/",
       "https://landezine.com/schoneberger-sudgelande-park-by-odious/",
       "https://landezine.com/may-19-oberlander-prize-forum-with-mario-schjetnan-maria-bellalta/",
       "https://landezine.com/loenen-memorial-cemetery-extension-by-karres-en-brands/",
