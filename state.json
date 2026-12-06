@@ -542,7 +542,8 @@
       "https://leibal.com/interiors/nijl/",
       "https://leibal.com/interiors/casa-tossal/",
       "https://leibal.com/interiors/fantastic-house-apartment/",
-      "https://leibal.com/interiors/screen-house/"
+      "https://leibal.com/interiors/screen-house/",
+      "https://leibal.com/interiors/birch-forest-house/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1114,7 +1115,8 @@
       "https://www.archdaily.com/998222/bulbul-house-volume-matrix-studio",
       "https://www.archdaily.com/1040994/stack-and-field-house-steffen-welsch-architects",
       "https://www.archdaily.com/998155/house-with-four-roofs-denkkamer",
-      "https://www.archdaily.com/1040883/bot-house-son-architecture"
+      "https://www.archdaily.com/1040883/bot-house-son-architecture",
+      "https://www.archdaily.com/998156/the-breathing-house-aangan-architects"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040519/house-among-the-trees-wrzeszcz-architekci-plus-mode-lina",
@@ -2183,9 +2185,12 @@
       "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
       "https://www.archdaily.com/1189585/studio-4-gil-mello-arquitetura",
       "https://www.archdaily.com/1189357/house-in-sanjo-tato-architects",
-      "https://www.archdaily.com/1189055/tiny-house-r-kmd-architekten-ag"
+      "https://www.archdaily.com/1189055/tiny-house-r-kmd-architekten-ag",
+      "https://www.archdaily.com/1021676/the-house-that-splits-voluar-arquitectura",
+      "https://www.archdaily.com/1187774/fysika-within-the-earth-alexandre-pavlidis-architect",
+      "https://www.archdaily.com/1189674/rancho-106-granatti-studio"
     ],
-    "archive_page": 291
+    "archive_page": 292
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2723,10 +2728,10 @@
       "https://www.dezeen.com/2026/06/18/set-arquitectura-argentina-white-modular-house/",
       "https://www.dezeen.com/2026/06/18/zha-zaha-hadid-architects-rebrand-patrik-schumacher-dezeen-agenda/",
       "https://www.dezeen.com/2026/06/19/antoni-gaudi-iconic-buildings/",
-      "https://www.dezeen.com/2026/06/19/james-turrell-as-seen-below-skyspace-aarhus-aros-museum/"
+      "https://www.dezeen.com/2026/06/19/james-turrell-as-seen-below-skyspace-aarhus-aros-museum/",
+      "https://www.dezeen.com/2026/06/19/herzog-de-meuron-titlis-tower-comments/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/19/herzog-de-meuron-titlis-tower-comments/",
       "https://www.dezeen.com/2026/06/19/alula-manara-space-observatory-heatherwick-studio-saudi-arabia/",
       "https://www.dezeen.com/2026/06/19/big-stem-university-bentonville-arkansas-renderings/",
       "https://www.dezeen.com/2026/06/20/herzog-de-meuron-office-headquarters-basel/",
@@ -4162,10 +4167,10 @@
       "https://landezine.com/zhang-jiang-ji-dian-gang-phase-4-west-block-by-dlc/",
       "https://landezine.com/urban-campus-lieven-amsterdam-by-bureau-bb/",
       "https://landezine.com/moses-bridge-by-road-architects/",
-      "https://landezine.com/schoneberger-sudgelande-park-by-odious/"
+      "https://landezine.com/schoneberger-sudgelande-park-by-odious/",
+      "https://landezine.com/may-19-oberlander-prize-forum-with-mario-schjetnan-maria-bellalta/"
     ],
     "queue_new": [
-      "https://landezine.com/may-19-oberlander-prize-forum-with-mario-schjetnan-maria-bellalta/",
       "https://landezine.com/loenen-memorial-cemetery-extension-by-karres-en-brands/",
       "https://landezine.com/park-am-gleisdreieck-westpark-by-atelier-loidl/",
       "https://landezine.com/30-october-radicepura-garden-festival/",
