@@ -547,11 +547,10 @@
       "https://leibal.com/interiors/birch-forest-house/",
       "https://leibal.com/interiors/project-an/",
       "https://leibal.com/interiors/d-house-3/",
-      "https://leibal.com/interiors/casa-alta/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/casa-alta/",
       "https://leibal.com/interiors/samanea-apartment/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1125,7 +1124,8 @@
       "https://www.archdaily.com/998156/the-breathing-house-aangan-architects",
       "https://www.archdaily.com/992575/glass-brick-dwelling-in-bayi-village-xauat",
       "https://www.archdaily.com/1040519/house-among-the-trees-wrzeszcz-architekci-plus-mode-lina",
-      "https://www.archdaily.com/997588/eaves-house-mcleod-bovell-modern-houses"
+      "https://www.archdaily.com/997588/eaves-house-mcleod-bovell-modern-houses",
+      "https://www.archdaily.com/997562/casa-azucar-studio-saxe"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040874/flying-vegetation-h-and-p-architects",
@@ -2209,9 +2209,12 @@
       "https://www.archdaily.com/1189817/stone-and-water-house-manuel-silva-zurita-plus-kalibra-arquitectura",
       "https://www.archdaily.com/1032989/house-nm-cfds-architecture",
       "https://www.archdaily.com/1189925/house-of-volumes-map-it",
-      "https://www.archdaily.com/1189716/courtyard-house-adjacent-to-ancient-woodland-angela-marquito-architecture"
+      "https://www.archdaily.com/1189716/courtyard-house-adjacent-to-ancient-woodland-angela-marquito-architecture",
+      "https://www.archdaily.com/1189951/two-family-house-hinderi-bunte-kollekti-ag",
+      "https://www.archdaily.com/1189827/the-lens-house-mu-architecture",
+      "https://www.archdaily.com/1189790/jesuino-house-canoa-arquitetura"
     ],
-    "archive_page": 294
+    "archive_page": 295
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2753,10 +2756,10 @@
       "https://www.dezeen.com/2026/06/19/herzog-de-meuron-titlis-tower-comments/",
       "https://www.dezeen.com/2026/06/19/alula-manara-space-observatory-heatherwick-studio-saudi-arabia/",
       "https://www.dezeen.com/2026/06/19/big-stem-university-bentonville-arkansas-renderings/",
-      "https://www.dezeen.com/2026/06/20/herzog-de-meuron-office-headquarters-basel/"
+      "https://www.dezeen.com/2026/06/20/herzog-de-meuron-office-headquarters-basel/",
+      "https://www.dezeen.com/2026/06/20/viewpoints-roundup/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/20/viewpoints-roundup/",
       "https://www.dezeen.com/2026/06/21/corner-shop-kister-architects-melbourne-renovation-courtyard-entrance/",
       "https://www.dezeen.com/2026/06/22/unknown-architects-house-on-a-dune-timber-cabin-netherlands/",
       "https://www.dezeen.com/2026/06/22/la-caverne-du-pont-neuf-interior-jr-paris/",
@@ -4202,10 +4205,10 @@
       "https://landezine.com/may-19-oberlander-prize-forum-with-mario-schjetnan-maria-bellalta/",
       "https://landezine.com/loenen-memorial-cemetery-extension-by-karres-en-brands/",
       "https://landezine.com/park-am-gleisdreieck-westpark-by-atelier-loidl/",
-      "https://landezine.com/30-october-radicepura-garden-festival/"
+      "https://landezine.com/30-october-radicepura-garden-festival/",
+      "https://landezine.com/university-campus-poppelsdorf-sinai/"
     ],
     "queue_new": [
-      "https://landezine.com/university-campus-poppelsdorf-sinai/",
       "https://landezine.com/honda-takeo-park-asobiba-by-design-network-associates/",
       "https://landezine.com/forest-park-in-bad-lippspringe-sinai/",
       "https://landezine.com/norrebrohus-by-vega-landskab/",
