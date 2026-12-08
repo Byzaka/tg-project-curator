@@ -546,9 +546,12 @@
       "https://leibal.com/interiors/screen-house/",
       "https://leibal.com/interiors/birch-forest-house/",
       "https://leibal.com/interiors/project-an/",
-      "https://leibal.com/interiors/d-house-3/"
+      "https://leibal.com/interiors/d-house-3/",
+      "https://leibal.com/interiors/casa-alta/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/samanea-apartment/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1121,7 +1124,8 @@
       "https://www.archdaily.com/1040883/bot-house-son-architecture",
       "https://www.archdaily.com/998156/the-breathing-house-aangan-architects",
       "https://www.archdaily.com/992575/glass-brick-dwelling-in-bayi-village-xauat",
-      "https://www.archdaily.com/1040519/house-among-the-trees-wrzeszcz-architekci-plus-mode-lina"
+      "https://www.archdaily.com/1040519/house-among-the-trees-wrzeszcz-architekci-plus-mode-lina",
+      "https://www.archdaily.com/997588/eaves-house-mcleod-bovell-modern-houses"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040874/flying-vegetation-h-and-p-architects",
@@ -2203,9 +2207,11 @@
       "https://www.archdaily.com/1189813/umai-house-veo-estudio",
       "https://www.archdaily.com/1189272/the-linhay-charles-gillespie-architecture",
       "https://www.archdaily.com/1189817/stone-and-water-house-manuel-silva-zurita-plus-kalibra-arquitectura",
-      "https://www.archdaily.com/1032989/house-nm-cfds-architecture"
+      "https://www.archdaily.com/1032989/house-nm-cfds-architecture",
+      "https://www.archdaily.com/1189925/house-of-volumes-map-it",
+      "https://www.archdaily.com/1189716/courtyard-house-adjacent-to-ancient-woodland-angela-marquito-architecture"
     ],
-    "archive_page": 293
+    "archive_page": 294
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2746,10 +2752,10 @@
       "https://www.dezeen.com/2026/06/19/james-turrell-as-seen-below-skyspace-aarhus-aros-museum/",
       "https://www.dezeen.com/2026/06/19/herzog-de-meuron-titlis-tower-comments/",
       "https://www.dezeen.com/2026/06/19/alula-manara-space-observatory-heatherwick-studio-saudi-arabia/",
-      "https://www.dezeen.com/2026/06/19/big-stem-university-bentonville-arkansas-renderings/"
+      "https://www.dezeen.com/2026/06/19/big-stem-university-bentonville-arkansas-renderings/",
+      "https://www.dezeen.com/2026/06/20/herzog-de-meuron-office-headquarters-basel/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/20/herzog-de-meuron-office-headquarters-basel/",
       "https://www.dezeen.com/2026/06/20/viewpoints-roundup/",
       "https://www.dezeen.com/2026/06/21/corner-shop-kister-architects-melbourne-renovation-courtyard-entrance/",
       "https://www.dezeen.com/2026/06/22/unknown-architects-house-on-a-dune-timber-cabin-netherlands/",
@@ -3382,7 +3388,11 @@
       "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/",
       "https://www.dezeen.com/2026/12/07/foster-faisaliah-tower-riyadh-damage/",
       "https://www.dezeen.com/2026/12/07/yeonhoji-media-art-gallery-oma-south-korea/",
-      "https://www.dezeen.com/2026/12/07/big-santanselmo-church-paris-center/"
+      "https://www.dezeen.com/2026/12/07/big-santanselmo-church-paris-center/",
+      "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/",
+      "https://www.dezeen.com/2026/12/08/dezeen-weekly-podcast-of-the-year-ibp-awards/",
+      "https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world/",
+      "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine/"
     ],
     "archive_page": 2
   },
@@ -4191,10 +4201,10 @@
       "https://landezine.com/schoneberger-sudgelande-park-by-odious/",
       "https://landezine.com/may-19-oberlander-prize-forum-with-mario-schjetnan-maria-bellalta/",
       "https://landezine.com/loenen-memorial-cemetery-extension-by-karres-en-brands/",
-      "https://landezine.com/park-am-gleisdreieck-westpark-by-atelier-loidl/"
+      "https://landezine.com/park-am-gleisdreieck-westpark-by-atelier-loidl/",
+      "https://landezine.com/30-october-radicepura-garden-festival/"
     ],
     "queue_new": [
-      "https://landezine.com/30-october-radicepura-garden-festival/",
       "https://landezine.com/university-campus-poppelsdorf-sinai/",
       "https://landezine.com/honda-takeo-park-asobiba-by-design-network-associates/",
       "https://landezine.com/forest-park-in-bad-lippspringe-sinai/",
@@ -4474,7 +4484,7 @@
       "https://landezine.com/call-amsterdam-seeks-design-teams-for-oba-next-and-the-new-heart-of-kraaiennest/",
       "https://landezine.com/down-lane-park-haringey-by-levitt-bernstein/"
     ],
-    "archive_page": 265
+    "archive_page": 270
   },
   "monstrum_projects": {
     "sent_urls": [
