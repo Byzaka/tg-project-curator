@@ -126,7 +126,8 @@
       "https://leibal.com/interiors/casa-tossal/",
       "https://leibal.com/interiors/d-house-3/",
       "https://leibal.com/interiors/guest-house/",
-      "https://leibal.com/interiors/tollymore/"
+      "https://leibal.com/interiors/tollymore/",
+      "https://leibal.com/interiors/house-in-county-laois/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -553,9 +554,12 @@
       "https://leibal.com/interiors/samanea-apartment/",
       "https://leibal.com/interiors/guest-house/",
       "https://leibal.com/interiors/sery/",
-      "https://leibal.com/interiors/tollymore/"
+      "https://leibal.com/interiors/tollymore/",
+      "https://leibal.com/interiors/house-in-county-laois/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/st-eriksplan/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1133,7 +1137,8 @@
       "https://www.archdaily.com/997562/casa-azucar-studio-saxe",
       "https://www.archdaily.com/1040874/flying-vegetation-h-and-p-architects",
       "https://www.archdaily.com/997164/blue-house-studio-mk27",
-      "https://www.archdaily.com/1041095/playfair-house-43-north-architecture"
+      "https://www.archdaily.com/1041095/playfair-house-43-north-architecture",
+      "https://www.archdaily.com/976014/mid-ridge-villa-ez-studio"
     ],
     "queue_new": [
       "https://www.archdaily.com/1039995/student-studies-46b-carmelina-and-aurelio-taller-de-arquitectura",
@@ -2228,9 +2233,12 @@
       "https://www.archdaily.com/1189923/dwelling-in-gotjawal-kim-o-architects",
       "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
       "https://www.archdaily.com/1189982/this-powerhouse-company",
-      "https://www.archdaily.com/1189848/casa-shalva-arquitectura-mixta"
+      "https://www.archdaily.com/1189848/casa-shalva-arquitectura-mixta",
+      "https://www.archdaily.com/1190121/lantern-house-leckie-studio-architecture-plus-design",
+      "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
+      "https://www.archdaily.com/1190048/knm-house-ken-workshop"
     ],
-    "archive_page": 296
+    "archive_page": 297
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2464,9 +2472,12 @@
       "https://www.archdaily.com/1188837/place-des-montrealaises-lemay-plus-angela-silver-plus-atkinsrealis",
       "https://www.archdaily.com/1187741/baietan-guangzhou-agence-ter",
       "https://www.archdaily.com/1189983/detura-park-taman-kejiranan-ppr-desa-tun-razak-eleena-jamil-architect",
-      "https://www.archdaily.com/1190047/chak-phupha-su-maha-nathee-park-shma-company-limited"
+      "https://www.archdaily.com/1190047/chak-phupha-su-maha-nathee-park-shma-company-limited",
+      "https://www.archdaily.com/943784/cabanon-1005-house-estudio-eyc"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://www.archdaily.com/1190025/pembroke-mill-lane-haworth-tompkins"
+    ],
     "archive_page": 81
   },
   "dezeen_arch": {
@@ -2778,10 +2789,10 @@
       "https://www.dezeen.com/2026/06/20/viewpoints-roundup/",
       "https://www.dezeen.com/2026/06/21/corner-shop-kister-architects-melbourne-renovation-courtyard-entrance/",
       "https://www.dezeen.com/2026/06/22/unknown-architects-house-on-a-dune-timber-cabin-netherlands/",
-      "https://www.dezeen.com/2026/06/22/la-caverne-du-pont-neuf-interior-jr-paris/"
+      "https://www.dezeen.com/2026/06/22/la-caverne-du-pont-neuf-interior-jr-paris/",
+      "https://www.dezeen.com/2026/06/22/digital-guide-london-design-festival-2026/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/22/digital-guide-london-design-festival-2026/",
       "https://www.dezeen.com/2026/06/22/no-1616-fence-rana-begum-webb-yates-london-festival-of-architecture/",
       "https://www.dezeen.com/2026/06/22/snohetta-miami-design-district-sweetbird-north/",
       "https://www.dezeen.com/2026/06/23/longhouse-farm-bastiaan-jongerius-architecten/",
@@ -3425,7 +3436,12 @@
       "https://www.dezeen.com/2026/12/10/studio-bark-coastal-erosion-houses/",
       "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/",
       "https://www.dezeen.com/2026/12/10/mackintosh-building-future-scottish-government-glasgow-school-art/",
-      "https://www.dezeen.com/2026/12/10/aia-gold-medal-2026-tod-williams-billie-tsien/"
+      "https://www.dezeen.com/2026/12/10/aia-gold-medal-2026-tod-williams-billie-tsien/",
+      "https://www.dezeen.com/2026/12/11/20x20-dezeen-weekly/",
+      "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview/",
+      "https://www.dezeen.com/2026/12/11/mccrery-war-on-terror-memorial-washington-dc/",
+      "https://www.dezeen.com/2026/12/11/all-male-panel-share-festival/",
+      "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii/"
     ],
     "archive_page": 2
   },
@@ -4239,10 +4255,10 @@
       "https://landezine.com/university-campus-poppelsdorf-sinai/",
       "https://landezine.com/honda-takeo-park-asobiba-by-design-network-associates/",
       "https://landezine.com/forest-park-in-bad-lippspringe-sinai/",
-      "https://landezine.com/norrebrohus-by-vega-landskab/"
+      "https://landezine.com/norrebrohus-by-vega-landskab/",
+      "https://landezine.com/play-landscape-be-mine-beringen-be-by-carve-and-omgeving/"
     ],
     "queue_new": [
-      "https://landezine.com/play-landscape-be-mine-beringen-be-by-carve-and-omgeving/",
       "https://landezine.com/cycling-through-limburg/",
       "https://landezine.com/see-the-projects-submitted-to-the-11th-edition-of-lila/",
       "https://landezine.com/blandan-park-lyon-by-base/",
@@ -4518,7 +4534,8 @@
       "https://landezine.com/down-lane-park-haringey-by-levitt-bernstein/",
       "https://landezine.com/ifla-invites-members-to-complete-urbio-ifla-survey-on-ai-and-urban-biodiversity/",
       "https://landezine.com/eclas-opens-call-for-abstracts-for-its-2027-conference-in-budapest/",
-      "https://landezine.com/nvtl-awards-four-prizes-and-two-honourable-mentions-at-the-nvtl-awards-2026/"
+      "https://landezine.com/nvtl-awards-four-prizes-and-two-honourable-mentions-at-the-nvtl-awards-2026/",
+      "https://landezine.com/laf-releases-future-now-summit-recordings-zines-and-teaching-guide/"
     ],
     "archive_page": 270
   },
