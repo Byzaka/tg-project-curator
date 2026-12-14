@@ -557,9 +557,12 @@
       "https://leibal.com/interiors/tollymore/",
       "https://leibal.com/interiors/house-in-county-laois/",
       "https://leibal.com/interiors/st-eriksplan/",
-      "https://leibal.com/interiors/berlin-penthouse/"
+      "https://leibal.com/interiors/berlin-penthouse/",
+      "https://leibal.com/interiors/american-lane/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/a-cabinet-of-curiosities-in-antwerp/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1143,7 +1146,8 @@
       "https://www.archdaily.com/967262/built-to-last-house-rinaldo-del-nero",
       "https://www.archdaily.com/1040415/kownatki-lake-house-archmondo",
       "https://www.archdaily.com/996512/zierhof-with-parlor-naemas-architekturkonzepte",
-      "https://www.archdaily.com/1041102/house-in-kitano-tomohiro-hata-architect-and-associates"
+      "https://www.archdaily.com/1041102/house-in-kitano-tomohiro-hata-architect-and-associates",
+      "https://www.archdaily.com/1173855/pepinak-house-apaloosa-estudio-de-arquitectura-y-diseno"
     ],
     "queue_new": [
       "https://www.archdaily.com/1039991/cosmos-house-cristian-nanzer",
@@ -2248,9 +2252,15 @@
       "https://www.archdaily.com/1189715/sunset-apartment-atelier-darchitecture-gardera-pastre",
       "https://www.archdaily.com/1189537/hks-house-tran-trung-architects",
       "https://www.archdaily.com/1021423/kronlob-island-vilhelm-lauritzen-architects-plus-cobe",
-      "https://www.archdaily.com/1189534/house-with-curvedwall-fujiwaramuro-architects"
+      "https://www.archdaily.com/1189534/house-with-curvedwall-fujiwaramuro-architects",
+      "https://www.archdaily.com/1189717/a-contemporary-signature-in-brick-engel-architecten",
+      "https://www.archdaily.com/1190213/jiang-deng-lu-house-shisuo-design-office",
+      "https://www.archdaily.com/1189720/volsem-a-new-layer-for-a-brussels-family-home-notan-office",
+      "https://www.archdaily.com/1190036/interstice-house-core-design-workshop",
+      "https://www.archdaily.com/1189921/the-albatross-house-mu-architecture",
+      "https://www.archdaily.com/1190081/bee-hive-residence-wallmakers"
     ],
-    "archive_page": 299
+    "archive_page": 300
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2806,10 +2816,10 @@
       "https://www.dezeen.com/2026/06/22/snohetta-miami-design-district-sweetbird-north/",
       "https://www.dezeen.com/2026/06/23/longhouse-farm-bastiaan-jongerius-architecten/",
       "https://www.dezeen.com/2026/06/23/aaltos-paimio-sanatorium-set-to-be-turned-into-future-oriented-hotel-by-snohetta/",
-      "https://www.dezeen.com/2026/06/23/hugh-simpson-arb-interview/"
+      "https://www.dezeen.com/2026/06/23/hugh-simpson-arb-interview/",
+      "https://www.dezeen.com/2026/06/23/antoni-gaudi-unique-style-video/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/23/antoni-gaudi-unique-style-video/",
       "https://www.dezeen.com/2026/06/23/tang-wing-american-democracy-new-york-city-ramsa/",
       "https://www.dezeen.com/2026/06/23/hotel-attraction-renders-gaudi-centenary-dezeen-debate/",
       "https://www.dezeen.com/2026/06/24/villa-corsica-neel-buddhadev-mumbai-india/",
@@ -3455,7 +3465,11 @@
       "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii/",
       "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/",
       "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera/",
-      "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/"
+      "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+      "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga/",
+      "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert/",
+      "https://www.dezeen.com/2026/12/14/best-architecture-2026-review/",
+      "https://www.dezeen.com/2026/12/14/make-room-exhibition-new-horizon-youth-centre/"
     ],
     "archive_page": 2
   },
@@ -4278,10 +4292,10 @@
       "https://landezine.com/see-the-projects-submitted-to-the-11th-edition-of-lila/",
       "https://landezine.com/blandan-park-lyon-by-base/",
       "https://landezine.com/20-july-competition-for-the-christo-and-jeanne-claude-center-for-contemporary-art/",
-      "https://landezine.com/okra-wins-international-competition-with-roma-continua/"
+      "https://landezine.com/okra-wins-international-competition-with-roma-continua/",
+      "https://landezine.com/toni-areal-pixel-park-by-studio-vulkan/"
     ],
     "queue_new": [
-      "https://landezine.com/toni-areal-pixel-park-by-studio-vulkan/",
       "https://landezine.com/terra-nova-biospherebelt-bbz-landschaftsarchitekten-arch42/",
       "https://landezine.com/vestled-by-schonherr-landscape-architects/",
       "https://landezine.com/jardin-des-joyeux-by-wagon-landscaping/",
@@ -4557,7 +4571,7 @@
       "https://landezine.com/schloss-dyck-foundation-and-eghn-open-nominations-for-european-garden-award-2027/",
       "https://landezine.com/institute-for-public-architecture-opens-call-for-2027-independent-project-residency/"
     ],
-    "archive_page": 270
+    "archive_page": 275
   },
   "monstrum_projects": {
     "sent_urls": [
