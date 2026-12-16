@@ -129,11 +129,10 @@
       "https://leibal.com/interiors/tollymore/",
       "https://leibal.com/interiors/house-in-county-laois/",
       "https://leibal.com/interiors/house-st2/",
-      "https://leibal.com/interiors/stammhaus/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/stammhaus/",
       "https://leibal.com/interiors/casa-wo/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "leibal_int": {
@@ -566,11 +565,10 @@
       "https://leibal.com/interiors/a-cabinet-of-curiosities-in-antwerp/",
       "https://leibal.com/interiors/house-st2/",
       "https://leibal.com/interiors/espacio-aguacate/",
-      "https://leibal.com/interiors/stammhaus/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/stammhaus/",
       "https://leibal.com/interiors/casa-wo/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1159,7 +1157,8 @@
       "https://www.archdaily.com/1039991/cosmos-house-cristian-nanzer",
       "https://www.archdaily.com/996425/one-legged-house-igarchitects",
       "https://www.archdaily.com/1041061/casa-luce-hk-associates-inc",
-      "https://www.archdaily.com/404803/ad-classics-habitat-67-moshe-safdie"
+      "https://www.archdaily.com/404803/ad-classics-habitat-67-moshe-safdie",
+      "https://www.archdaily.com/995958/antonio-granjo-mixed-use-complex-fragmentos"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040951/macmasters-jorge-hrdina-architects",
@@ -2275,9 +2274,13 @@
       "https://www.archdaily.com/1190204/curacavi-house-gitc-arquitectura",
       "https://www.archdaily.com/1190255/heinemann-house-fgmf",
       "https://www.archdaily.com/1029961/magarola-house-raul-sanchez-architects",
-      "https://www.archdaily.com/1190000/jaltarang-house-pma-madhushala"
+      "https://www.archdaily.com/1190000/jaltarang-house-pma-madhushala",
+      "https://www.archdaily.com/1190356/house-in-the-city-02-japa-studio",
+      "https://www.archdaily.com/1031250/house-jn109-suav",
+      "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
+      "https://www.archdaily.com/1190120/full-house-leckie-studio-architecture-plus-design"
     ],
-    "archive_page": 302
+    "archive_page": 303
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2840,10 +2843,10 @@
       "https://www.dezeen.com/2026/06/23/tang-wing-american-democracy-new-york-city-ramsa/",
       "https://www.dezeen.com/2026/06/23/hotel-attraction-renders-gaudi-centenary-dezeen-debate/",
       "https://www.dezeen.com/2026/06/24/villa-corsica-neel-buddhadev-mumbai-india/",
-      "https://www.dezeen.com/2026/06/24/remise-rosa-hello-wood/"
+      "https://www.dezeen.com/2026/06/24/remise-rosa-hello-wood/",
+      "https://www.dezeen.com/2026/06/24/lanza-atelier-2026-serpentine-pavilion-video-interview/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/24/lanza-atelier-2026-serpentine-pavilion-video-interview/",
       "https://www.dezeen.com/2026/06/24/gaudi-lesser-known-gothic-buildings/",
       "https://www.dezeen.com/2026/06/24/crosby-studios-new-york-home-of-football-air-afrique-exhibition/",
       "https://www.dezeen.com/2026/06/25/cubitts-headquarters-london-51-architecture/",
@@ -3498,7 +3501,8 @@
       "https://www.dezeen.com/2026/12/16/twentieth-century-society-coming-of-age/",
       "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review/",
       "https://www.dezeen.com/2026/12/16/the-scoop-corstorphine-wright-trimble-sketchup/",
-      "https://www.dezeen.com/2026/12/16/housing-on-the-marshes-ofis-architects/"
+      "https://www.dezeen.com/2026/12/16/housing-on-the-marshes-ofis-architects/",
+      "https://www.dezeen.com/2026/12/16/kpf-civilian-bard-dormitories-new-york/"
     ],
     "archive_page": 2
   },
@@ -4325,10 +4329,10 @@
       "https://landezine.com/toni-areal-pixel-park-by-studio-vulkan/",
       "https://landezine.com/vestled-by-schonherr-landscape-architects/",
       "https://landezine.com/jardin-des-joyeux-by-wagon-landscaping/",
-      "https://landezine.com/harbour-quarter-square-by-redscape/"
+      "https://landezine.com/harbour-quarter-square-by-redscape/",
+      "https://landezine.com/invited-jurors-announced-for-the-streetlife-design-competition/"
     ],
     "queue_new": [
-      "https://landezine.com/invited-jurors-announced-for-the-streetlife-design-competition/",
       "https://landezine.com/ringdijkpark-by-delva/",
       "https://landezine.com/eyes-on-place-by-nanjing-forestry-university-college-of-landscape-architecture-profiles/",
       "https://landezine.com/palm-springs-downtown-park-by-rios/",
@@ -4600,7 +4604,9 @@
       "https://landezine.com/institute-for-public-architecture-opens-call-for-2027-independent-project-residency/",
       "https://landezine.com/parc-gloria-by-22-degres/",
       "https://landezine.com/david-h-koch-plaza-at-the-metropolitan-museum-of-art-olin-landscape-architecture/",
-      "https://landezine.com/park-by-sla-landscape-architecture/"
+      "https://landezine.com/park-by-sla-landscape-architecture/",
+      "https://landezine.com/registration-open-for-the-european-award-ahi-2027/",
+      "https://landezine.com/registration-opens-for-the-lenotre-landscape-forum-2027/"
     ],
     "archive_page": 280
   },
