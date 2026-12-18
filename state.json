@@ -131,11 +131,10 @@
       "https://leibal.com/interiors/house-st2/",
       "https://leibal.com/interiors/stammhaus/",
       "https://leibal.com/interiors/casa-wo/",
-      "https://leibal.com/interiors/house-with-rope-and-ladder/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/house-with-rope-and-ladder/",
       "https://leibal.com/interiors/open-byre/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "leibal_int": {
@@ -570,11 +569,10 @@
       "https://leibal.com/interiors/espacio-aguacate/",
       "https://leibal.com/interiors/stammhaus/",
       "https://leibal.com/interiors/casa-wo/",
-      "https://leibal.com/interiors/house-with-rope-and-ladder/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/house-with-rope-and-ladder/",
       "https://leibal.com/interiors/open-byre/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1166,10 +1164,10 @@
       "https://www.archdaily.com/404803/ad-classics-habitat-67-moshe-safdie",
       "https://www.archdaily.com/995958/antonio-granjo-mixed-use-complex-fragmentos",
       "https://www.archdaily.com/1040951/macmasters-jorge-hrdina-architects",
-      "https://www.archdaily.com/995761/erler-house-meier-unger"
+      "https://www.archdaily.com/995761/erler-house-meier-unger",
+      "https://www.archdaily.com/1040990/25-columns"
     ],
     "queue_new": [
-      "https://www.archdaily.com/1040990/25-columns",
       "https://www.archdaily.com/1040707/northview-point-apartments-brooks-scarpa-huber",
       "https://www.archdaily.com/1040527/dam-house-bernardes-arquitetura",
       "https://www.archdaily.com/1041138/villa-68-mas-architecture-workshop",
@@ -2289,7 +2287,10 @@
       "https://www.archdaily.com/1067594/house-in-casilda-hg-arquitecto",
       "https://www.archdaily.com/1019853/guesthouse-and-national-monument-de-nieuwe-context",
       "https://www.archdaily.com/1190180/de-blikvanger-corten-steel-housing-block-bureau-fraai-plus-grosfeld-bekkers-van-der-velde-architecten",
-      "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura"
+      "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura",
+      "https://www.archdaily.com/1189896/house-in-kido-atelier-nagara-architectural-design-office",
+      "https://www.archdaily.com/1190453/grama-house-studio-arthur-casas",
+      "https://www.archdaily.com/1024834/san-bruno-beach-house-reyesrios-plus-larrain-arquitectos"
     ],
     "archive_page": 304
   },
@@ -2860,7 +2861,6 @@
       "https://www.dezeen.com/2026/06/24/crosby-studios-new-york-home-of-football-air-afrique-exhibition/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/25/cubitts-headquarters-london-51-architecture/",
       "https://www.dezeen.com/2026/06/25/neal-shasore-riba-presidential-election-opinion/",
       "https://www.dezeen.com/2026/06/25/fonolleres-house-extension-anna-eugeni-bach-catalan-spain/",
       "https://www.dezeen.com/2026/06/25/snohetta-miami-design-district-sweetbird-north-dezeen-debate/",
@@ -3517,7 +3517,8 @@
       "https://www.dezeen.com/2026/12/17/downloadable-timber-sauna-tekla/",
       "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out/",
       "https://www.dezeen.com/2026/12/17/aric-chen-steps-down-zaha-hadid-foundation/",
-      "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/"
+      "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/",
+      "https://www.dezeen.com/2026/12/18/madeleine-blanchfield-seafarm-house-australia/"
     ],
     "archive_page": 2
   },
@@ -3794,7 +3795,8 @@
       "https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-queens/",
       "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
       "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
-      "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/"
+      "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
+      "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -4347,10 +4349,10 @@
       "https://landezine.com/harbour-quarter-square-by-redscape/",
       "https://landezine.com/invited-jurors-announced-for-the-streetlife-design-competition/",
       "https://landezine.com/ringdijkpark-by-delva/",
-      "https://landezine.com/eyes-on-place-by-nanjing-forestry-university-college-of-landscape-architecture-profiles/"
+      "https://landezine.com/eyes-on-place-by-nanjing-forestry-university-college-of-landscape-architecture-profiles/",
+      "https://landezine.com/palm-springs-downtown-park-by-rios/"
     ],
     "queue_new": [
-      "https://landezine.com/palm-springs-downtown-park-by-rios/",
       "https://landezine.com/3-august-lina-open-call-for-emerging-creatives-in-spatial-practices/",
       "https://landezine.com/chilton-square-by-root-and-erect/",
       "https://landezine.com/parco-reggia-di-rivalta-by-openfabric/",
