@@ -132,7 +132,8 @@
       "https://leibal.com/interiors/stammhaus/",
       "https://leibal.com/interiors/casa-wo/",
       "https://leibal.com/interiors/house-with-rope-and-ladder/",
-      "https://leibal.com/interiors/open-byre/"
+      "https://leibal.com/interiors/open-byre/",
+      "https://leibal.com/interiors/highbury-hill-garden-studio/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -570,9 +571,12 @@
       "https://leibal.com/interiors/stammhaus/",
       "https://leibal.com/interiors/casa-wo/",
       "https://leibal.com/interiors/house-with-rope-and-ladder/",
-      "https://leibal.com/interiors/open-byre/"
+      "https://leibal.com/interiors/open-byre/",
+      "https://leibal.com/interiors/sodermalm-apartment/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/highbury-hill-garden-studio/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1165,7 +1169,8 @@
       "https://www.archdaily.com/995958/antonio-granjo-mixed-use-complex-fragmentos",
       "https://www.archdaily.com/1040951/macmasters-jorge-hrdina-architects",
       "https://www.archdaily.com/995761/erler-house-meier-unger",
-      "https://www.archdaily.com/1040990/25-columns"
+      "https://www.archdaily.com/1040990/25-columns",
+      "https://www.archdaily.com/995570/house-of-canopies-studio-motley"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040707/northview-point-apartments-brooks-scarpa-huber",
@@ -2290,9 +2295,10 @@
       "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura",
       "https://www.archdaily.com/1189896/house-in-kido-atelier-nagara-architectural-design-office",
       "https://www.archdaily.com/1190453/grama-house-studio-arthur-casas",
-      "https://www.archdaily.com/1024834/san-bruno-beach-house-reyesrios-plus-larrain-arquitectos"
+      "https://www.archdaily.com/1024834/san-bruno-beach-house-reyesrios-plus-larrain-arquitectos",
+      "https://www.archdaily.com/1190571/waterview-house-the-ranch-mine"
     ],
-    "archive_page": 304
+    "archive_page": 305
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2533,7 +2539,7 @@
       "https://www.archdaily.com/1188318/agriturismo-lawanda-studio-raro"
     ],
     "queue_new": [],
-    "archive_page": 81
+    "archive_page": 82
   },
   "dezeen_arch": {
     "sent_urls": [
@@ -2858,10 +2864,10 @@
       "https://www.dezeen.com/2026/06/24/remise-rosa-hello-wood/",
       "https://www.dezeen.com/2026/06/24/lanza-atelier-2026-serpentine-pavilion-video-interview/",
       "https://www.dezeen.com/2026/06/24/gaudi-lesser-known-gothic-buildings/",
-      "https://www.dezeen.com/2026/06/24/crosby-studios-new-york-home-of-football-air-afrique-exhibition/"
+      "https://www.dezeen.com/2026/06/24/crosby-studios-new-york-home-of-football-air-afrique-exhibition/",
+      "https://www.dezeen.com/2026/06/25/neal-shasore-riba-presidential-election-opinion/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/25/neal-shasore-riba-presidential-election-opinion/",
       "https://www.dezeen.com/2026/06/25/fonolleres-house-extension-anna-eugeni-bach-catalan-spain/",
       "https://www.dezeen.com/2026/06/25/snohetta-miami-design-district-sweetbird-north-dezeen-debate/",
       "https://www.dezeen.com/2026/06/25/meganom-manhattan-skyscraper-thousands-custom-aluminium-bricks/",
@@ -3518,7 +3524,11 @@
       "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out/",
       "https://www.dezeen.com/2026/12/17/aric-chen-steps-down-zaha-hadid-foundation/",
       "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/",
-      "https://www.dezeen.com/2026/12/18/madeleine-blanchfield-seafarm-house-australia/"
+      "https://www.dezeen.com/2026/12/18/madeleine-blanchfield-seafarm-house-australia/",
+      "https://www.dezeen.com/2026/12/18/pup-architects-hq-london/",
+      "https://www.dezeen.com/2026/12/18/guggenheim-abu-dhabi-gta-vi-dezeen-weekly/",
+      "https://www.dezeen.com/2026/12/16/gta-vi-cities/",
+      "https://www.dezeen.com/2026/12/18/top-staircases-2026-review/"
     ],
     "archive_page": 2
   },
@@ -4350,10 +4360,10 @@
       "https://landezine.com/invited-jurors-announced-for-the-streetlife-design-competition/",
       "https://landezine.com/ringdijkpark-by-delva/",
       "https://landezine.com/eyes-on-place-by-nanjing-forestry-university-college-of-landscape-architecture-profiles/",
-      "https://landezine.com/palm-springs-downtown-park-by-rios/"
+      "https://landezine.com/palm-springs-downtown-park-by-rios/",
+      "https://landezine.com/3-august-lina-open-call-for-emerging-creatives-in-spatial-practices/"
     ],
     "queue_new": [
-      "https://landezine.com/3-august-lina-open-call-for-emerging-creatives-in-spatial-practices/",
       "https://landezine.com/chilton-square-by-root-and-erect/",
       "https://landezine.com/parco-reggia-di-rivalta-by-openfabric/",
       "https://landezine.com/the-linear-forest-by-arpentere/",
@@ -4623,7 +4633,10 @@
       "https://landezine.com/david-h-koch-plaza-at-the-metropolitan-museum-of-art-olin-landscape-architecture/",
       "https://landezine.com/park-by-sla-landscape-architecture/",
       "https://landezine.com/registration-open-for-the-european-award-ahi-2027/",
-      "https://landezine.com/registration-opens-for-the-lenotre-landscape-forum-2027/"
+      "https://landezine.com/registration-opens-for-the-lenotre-landscape-forum-2027/",
+      "https://landezine.com/branch-yokohama-nanbu-market-by-stgk/",
+      "https://landezine.com/14-january-urban-river-reclamation-park-archiol-international-design-competition/",
+      "https://landezine.com/architectural-essay-writing-competition-8th-cycle-living-in-crisis/"
     ],
     "archive_page": 280
   },
