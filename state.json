@@ -573,7 +573,8 @@
       "https://leibal.com/interiors/house-with-rope-and-ladder/",
       "https://leibal.com/interiors/open-byre/",
       "https://leibal.com/interiors/sodermalm-apartment/",
-      "https://leibal.com/interiors/highbury-hill-garden-studio/"
+      "https://leibal.com/interiors/highbury-hill-garden-studio/",
+      "https://leibal.com/interiors/residence-vblr/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1170,7 +1171,8 @@
       "https://www.archdaily.com/995761/erler-house-meier-unger",
       "https://www.archdaily.com/1040990/25-columns",
       "https://www.archdaily.com/995570/house-of-canopies-studio-motley",
-      "https://www.archdaily.com/1040707/northview-point-apartments-brooks-scarpa-huber"
+      "https://www.archdaily.com/1040707/northview-point-apartments-brooks-scarpa-huber",
+      "https://www.archdaily.com/995357/st-vincents-place-residence-be-architecture"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040527/dam-house-bernardes-arquitetura",
@@ -2298,9 +2300,10 @@
       "https://www.archdaily.com/1190571/waterview-house-the-ranch-mine",
       "https://www.archdaily.com/1190234/sacavem-building-oco",
       "https://www.archdaily.com/1190208/villas-rosavento-th-tara-arquitectura",
-      "https://www.archdaily.com/1190468/mirante-annex-siqueira-plus-azul-arquitetura"
+      "https://www.archdaily.com/1190468/mirante-annex-siqueira-plus-azul-arquitetura",
+      "https://www.archdaily.com/1190154/casolare-b-arcangeli-studio"
     ],
-    "archive_page": 305
+    "archive_page": 306
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2869,10 +2872,10 @@
       "https://www.dezeen.com/2026/06/24/gaudi-lesser-known-gothic-buildings/",
       "https://www.dezeen.com/2026/06/24/crosby-studios-new-york-home-of-football-air-afrique-exhibition/",
       "https://www.dezeen.com/2026/06/25/neal-shasore-riba-presidential-election-opinion/",
-      "https://www.dezeen.com/2026/06/25/fonolleres-house-extension-anna-eugeni-bach-catalan-spain/"
+      "https://www.dezeen.com/2026/06/25/fonolleres-house-extension-anna-eugeni-bach-catalan-spain/",
+      "https://www.dezeen.com/2026/06/25/snohetta-miami-design-district-sweetbird-north-dezeen-debate/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/25/snohetta-miami-design-district-sweetbird-north-dezeen-debate/",
       "https://www.dezeen.com/2026/06/25/meganom-manhattan-skyscraper-thousands-custom-aluminium-bricks/",
       "https://www.dezeen.com/2026/06/26/dar-al-funoon-abu-dhabi-frank-gehry/",
       "https://www.dezeen.com/2026/06/26/gaudi-dezeen-weekly-podcast/",
@@ -3532,7 +3535,8 @@
       "https://www.dezeen.com/2026/12/18/guggenheim-abu-dhabi-gta-vi-dezeen-weekly/",
       "https://www.dezeen.com/2026/12/16/gta-vi-cities/",
       "https://www.dezeen.com/2026/12/18/top-staircases-2026-review/",
-      "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/"
+      "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/",
+      "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/"
     ],
     "archive_page": 2
   },
@@ -3810,9 +3814,12 @@
       "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
       "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
       "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
-      "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/"
+      "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
+      "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/"
+    ],
     "archive_page": 2
   },
   "landezine_play": {
@@ -4366,10 +4373,10 @@
       "https://landezine.com/eyes-on-place-by-nanjing-forestry-university-college-of-landscape-architecture-profiles/",
       "https://landezine.com/palm-springs-downtown-park-by-rios/",
       "https://landezine.com/3-august-lina-open-call-for-emerging-creatives-in-spatial-practices/",
-      "https://landezine.com/chilton-square-by-root-and-erect/"
+      "https://landezine.com/chilton-square-by-root-and-erect/",
+      "https://landezine.com/parco-reggia-di-rivalta-by-openfabric/"
     ],
     "queue_new": [
-      "https://landezine.com/parco-reggia-di-rivalta-by-openfabric/",
       "https://landezine.com/the-linear-forest-by-arpentere/",
       "https://landezine.com/scenic-path-along-igualadas-old-gypsum-mines-by-batlleiroig/",
       "https://landezine.com/north-wharf-promenade-by-taylor-cullity-lethlean-tcl/",
@@ -4642,7 +4649,7 @@
       "https://landezine.com/14-january-urban-river-reclamation-park-archiol-international-design-competition/",
       "https://landezine.com/architectural-essay-writing-competition-8th-cycle-living-in-crisis/"
     ],
-    "archive_page": 280
+    "archive_page": 285
   },
   "monstrum_projects": {
     "sent_urls": [
