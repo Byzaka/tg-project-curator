@@ -133,7 +133,8 @@
       "https://leibal.com/interiors/casa-wo/",
       "https://leibal.com/interiors/house-with-rope-and-ladder/",
       "https://leibal.com/interiors/open-byre/",
-      "https://leibal.com/interiors/highbury-hill-garden-studio/"
+      "https://leibal.com/interiors/highbury-hill-garden-studio/",
+      "https://leibal.com/interiors/tucker/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -575,7 +576,8 @@
       "https://leibal.com/interiors/sodermalm-apartment/",
       "https://leibal.com/interiors/highbury-hill-garden-studio/",
       "https://leibal.com/interiors/residence-vblr/",
-      "https://leibal.com/interiors/gregorio-de-la-revilla/"
+      "https://leibal.com/interiors/gregorio-de-la-revilla/",
+      "https://leibal.com/interiors/tucker/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1176,7 +1178,8 @@
       "https://www.archdaily.com/995357/st-vincents-place-residence-be-architecture",
       "https://www.archdaily.com/1040527/dam-house-bernardes-arquitetura",
       "https://www.archdaily.com/995167/house-for-two-artists-mikael-bergquist-arkitektkontor",
-      "https://www.archdaily.com/1041138/villa-68-mas-architecture-workshop"
+      "https://www.archdaily.com/1041138/villa-68-mas-architecture-workshop",
+      "https://www.archdaily.com/994945/house-with-courtyards-christos-pavlou-architecture"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040997/unfinished-house-david-brodsky-plus-alexander-brodsky",
@@ -2309,9 +2312,11 @@
       "https://www.archdaily.com/1190601/sasso-nero-house-buck-and-simple",
       "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik",
       "https://www.archdaily.com/1190575/bossa-building-architects-office",
-      "https://www.archdaily.com/1190607/mezquite-apartments-void-studio"
+      "https://www.archdaily.com/1190607/mezquite-apartments-void-studio",
+      "https://www.archdaily.com/1190372/awai-no-ya-house-nobuyasu-hattori-plus-shota-koga",
+      "https://www.archdaily.com/1190138/house-of-liquid-light-craft-narrative"
     ],
-    "archive_page": 307
+    "archive_page": 308
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2551,9 +2556,12 @@
       "https://www.archdaily.com/1190201/nuhaus-pavilion-cazorla-minali",
       "https://www.archdaily.com/1188318/agriturismo-lawanda-studio-raro",
       "https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje",
-      "https://www.archdaily.com/1190572/musalla-al-nakheel-taqleem"
+      "https://www.archdaily.com/1190572/musalla-al-nakheel-taqleem",
+      "https://www.archdaily.com/1190658/el-jaguar-park-colectivo-c733"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://www.archdaily.com/1190572/musalla-al-nakheel-taqleem-rasha-saffarini"
+    ],
     "archive_page": 82
   },
   "dezeen_arch": {
@@ -2885,10 +2893,10 @@
       "https://www.dezeen.com/2026/06/25/snohetta-miami-design-district-sweetbird-north-dezeen-debate/",
       "https://www.dezeen.com/2026/06/25/meganom-manhattan-skyscraper-thousands-custom-aluminium-bricks/",
       "https://www.dezeen.com/2026/06/26/dar-al-funoon-abu-dhabi-frank-gehry/",
-      "https://www.dezeen.com/2026/06/26/gaudi-dezeen-weekly-podcast/"
+      "https://www.dezeen.com/2026/06/26/gaudi-dezeen-weekly-podcast/",
+      "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/",
       "https://www.dezeen.com/2026/06/26/hotel-attraction-renders-gaudi-centenary-comments/",
       "https://www.dezeen.com/2026/06/27/skylark-house-of-em-shropshire-stepped-brick-house/",
       "https://www.dezeen.com/2026/06/28/curved-brick-buildings-roundup/",
@@ -3830,11 +3838,10 @@
       "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
       "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
       "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
-      "https://www.dezeen.com/2026/12/21/best-interiors-2026-review/"
-    ],
-    "queue_new": [
+      "https://www.dezeen.com/2026/12/21/best-interiors-2026-review/",
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "landezine_play": {
@@ -4392,10 +4399,10 @@
       "https://landezine.com/parco-reggia-di-rivalta-by-openfabric/",
       "https://landezine.com/the-linear-forest-by-arpentere/",
       "https://landezine.com/scenic-path-along-igualadas-old-gypsum-mines-by-batlleiroig/",
-      "https://landezine.com/north-wharf-promenade-by-taylor-cullity-lethlean-tcl/"
+      "https://landezine.com/north-wharf-promenade-by-taylor-cullity-lethlean-tcl/",
+      "https://landezine.com/tirana-protests-over-construction-in-albanias-protected-coastal-landscape/"
     ],
     "queue_new": [
-      "https://landezine.com/tirana-protests-over-construction-in-albanias-protected-coastal-landscape/",
       "https://landezine.com/1-august-international-urban-project-award-2026/",
       "https://landezine.com/hacienda-by-surfacedesign/",
       "https://landezine.com/the-grand-voyeux-regional-nature-reserve-by-territoires/",
@@ -4666,7 +4673,7 @@
       "https://landezine.com/aslaifla-2027-in-chicago-invites-presentation-proposals/",
       "https://landezine.com/apply-for-our-common-grounds-a-residential-intensive-at-borgo-ex-in-sicily/"
     ],
-    "archive_page": 285
+    "archive_page": 290
   },
   "monstrum_projects": {
     "sent_urls": [
