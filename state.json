@@ -577,9 +577,12 @@
       "https://leibal.com/interiors/highbury-hill-garden-studio/",
       "https://leibal.com/interiors/residence-vblr/",
       "https://leibal.com/interiors/gregorio-de-la-revilla/",
-      "https://leibal.com/interiors/tucker/"
+      "https://leibal.com/interiors/tucker/",
+      "https://leibal.com/interiors/gardiners-hill/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/cuba-apartment/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1180,7 +1183,8 @@
       "https://www.archdaily.com/995167/house-for-two-artists-mikael-bergquist-arkitektkontor",
       "https://www.archdaily.com/1041138/villa-68-mas-architecture-workshop",
       "https://www.archdaily.com/994945/house-with-courtyards-christos-pavlou-architecture",
-      "https://www.archdaily.com/1040997/unfinished-house-david-brodsky-plus-alexander-brodsky"
+      "https://www.archdaily.com/1040997/unfinished-house-david-brodsky-plus-alexander-brodsky",
+      "https://www.archdaily.com/911825/urban-refuge-studio-house-estudio-berzero-jaros"
     ],
     "queue_new": [
       "https://www.archdaily.com/1041073/rockpool-architecture-saville-isaacs",
@@ -2319,7 +2323,7 @@
       "https://www.archdaily.com/1190511/baroneza-house-studio-arthur-casas",
       "https://www.archdaily.com/1190689/guido-house-masa-plus-ba"
     ],
-    "archive_page": 308
+    "archive_page": 309
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2899,7 +2903,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/27/skylark-house-of-em-shropshire-stepped-brick-house/",
       "https://www.dezeen.com/2026/06/28/curved-brick-buildings-roundup/",
       "https://www.dezeen.com/2026/06/28/david-kohn-architects-house-hill/",
       "https://www.dezeen.com/2026/06/28/casa-en-palmilla-los-cabos-estudio-ignacio-urquiza-ana-paula-de-alba/",
@@ -3561,7 +3564,9 @@
       "https://www.dezeen.com/2026/12/21/new-northwest-architecture-book-lauren-gallow/",
       "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition/",
       "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio/",
-      "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/"
+      "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/",
+      "https://www.dezeen.com/2026/12/22/top-home-extensions-2026/",
+      "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/"
     ],
     "archive_page": 2
   },
@@ -4406,10 +4411,10 @@
       "https://landezine.com/scenic-path-along-igualadas-old-gypsum-mines-by-batlleiroig/",
       "https://landezine.com/north-wharf-promenade-by-taylor-cullity-lethlean-tcl/",
       "https://landezine.com/tirana-protests-over-construction-in-albanias-protected-coastal-landscape/",
-      "https://landezine.com/1-august-international-urban-project-award-2026/"
+      "https://landezine.com/1-august-international-urban-project-award-2026/",
+      "https://landezine.com/hacienda-by-surfacedesign/"
     ],
     "queue_new": [
-      "https://landezine.com/hacienda-by-surfacedesign/",
       "https://landezine.com/the-grand-voyeux-regional-nature-reserve-by-territoires/",
       "https://landezine.com/lila-2020-square-maimat-by-emma-blanc-france/",
       "https://landezine.com/qunli-national-urban-wetland-by-turenscape/",
@@ -4676,7 +4681,9 @@
       "https://landezine.com/14-january-urban-river-reclamation-park-archiol-international-design-competition/",
       "https://landezine.com/architectural-essay-writing-competition-8th-cycle-living-in-crisis/",
       "https://landezine.com/aslaifla-2027-in-chicago-invites-presentation-proposals/",
-      "https://landezine.com/apply-for-our-common-grounds-a-residential-intensive-at-borgo-ex-in-sicily/"
+      "https://landezine.com/apply-for-our-common-grounds-a-residential-intensive-at-borgo-ex-in-sicily/",
+      "https://landezine.com/panorama-park-by-hood-design-studio/",
+      "https://landezine.com/cambridge-talks-2027-whats-in-a-type-calls-for-abstracts/"
     ],
     "archive_page": 290
   },
