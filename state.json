@@ -579,9 +579,12 @@
       "https://leibal.com/interiors/gregorio-de-la-revilla/",
       "https://leibal.com/interiors/tucker/",
       "https://leibal.com/interiors/gardiners-hill/",
-      "https://leibal.com/interiors/cuba-apartment/"
+      "https://leibal.com/interiors/cuba-apartment/",
+      "https://leibal.com/interiors/gore-street-house/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/the-altar/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1184,7 +1187,8 @@
       "https://www.archdaily.com/994945/house-with-courtyards-christos-pavlou-architecture",
       "https://www.archdaily.com/1040997/unfinished-house-david-brodsky-plus-alexander-brodsky",
       "https://www.archdaily.com/911825/urban-refuge-studio-house-estudio-berzero-jaros",
-      "https://www.archdaily.com/1041073/rockpool-architecture-saville-isaacs"
+      "https://www.archdaily.com/1041073/rockpool-architecture-saville-isaacs",
+      "https://www.archdaily.com/994541/chromatic-house-anagram-architects"
     ],
     "queue_new": [
       "https://www.archdaily.com/1041135/old-residence-in-kitayama-td-atelier-plus-endo-shojiro-design",
@@ -2324,9 +2328,11 @@
       "https://www.archdaily.com/1190515/casa-da-rocha-hpa-arquitetura-e-investimentos",
       "https://www.archdaily.com/1190045/hokuriku-residence-n-chidori-studio",
       "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
-      "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura"
+      "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura",
+      "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
+      "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co"
     ],
-    "archive_page": 309
+    "archive_page": 310
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2907,7 +2913,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/28/david-kohn-architects-house-hill/",
       "https://www.dezeen.com/2026/06/28/casa-en-palmilla-los-cabos-estudio-ignacio-urquiza-ana-paula-de-alba/",
       "https://www.dezeen.com/2026/06/29/billard-leece-partnership-wattle-building-childrens-hospital-sydney/",
       "https://www.dezeen.com/2026/06/29/joe-burke-leyton-house/",
@@ -3569,7 +3574,10 @@
       "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio/",
       "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/",
       "https://www.dezeen.com/2026/12/22/top-home-extensions-2026/",
-      "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/"
+      "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/",
+      "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
+      "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/",
+      "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/"
     ],
     "archive_page": 2
   },
@@ -4416,10 +4424,10 @@
       "https://landezine.com/tirana-protests-over-construction-in-albanias-protected-coastal-landscape/",
       "https://landezine.com/1-august-international-urban-project-award-2026/",
       "https://landezine.com/hacienda-by-surfacedesign/",
-      "https://landezine.com/the-grand-voyeux-regional-nature-reserve-by-territoires/"
+      "https://landezine.com/the-grand-voyeux-regional-nature-reserve-by-territoires/",
+      "https://landezine.com/lila-2020-square-maimat-by-emma-blanc-france/"
     ],
     "queue_new": [
-      "https://landezine.com/lila-2020-square-maimat-by-emma-blanc-france/",
       "https://landezine.com/qunli-national-urban-wetland-by-turenscape/",
       "https://landezine.com/park-am-gleisdreieck-iii-flaschenhals-by-atelier-loidl/",
       "https://landezine.com/public-park-of-de-panne-by-omgeving/",
