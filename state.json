@@ -580,11 +580,10 @@
       "https://leibal.com/interiors/tucker/",
       "https://leibal.com/interiors/gardiners-hill/",
       "https://leibal.com/interiors/cuba-apartment/",
-      "https://leibal.com/interiors/gore-street-house/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/gore-street-house/",
       "https://leibal.com/interiors/the-altar/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1188,10 +1187,10 @@
       "https://www.archdaily.com/1040997/unfinished-house-david-brodsky-plus-alexander-brodsky",
       "https://www.archdaily.com/911825/urban-refuge-studio-house-estudio-berzero-jaros",
       "https://www.archdaily.com/1041073/rockpool-architecture-saville-isaacs",
-      "https://www.archdaily.com/994541/chromatic-house-anagram-architects"
+      "https://www.archdaily.com/994541/chromatic-house-anagram-architects",
+      "https://www.archdaily.com/1041135/old-residence-in-kitayama-td-atelier-plus-endo-shojiro-design"
     ],
     "queue_new": [
-      "https://www.archdaily.com/1041135/old-residence-in-kitayama-td-atelier-plus-endo-shojiro-design",
       "https://www.archdaily.com/1041060/farmhouse-in-a-meadow-elliottarchitects",
       "https://www.archdaily.com/1040489/trama-house-beatriz-henriques-arquitetura",
       "https://www.archdaily.com/1041142/reinterpreting-a-50-year-old-building-in-myeongnyun-dong-sukchulmok-plus-brbb-architects",
@@ -2330,7 +2329,8 @@
       "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
       "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura",
       "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
-      "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co"
+      "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+      "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura"
     ],
     "archive_page": 310
   },
@@ -2913,7 +2913,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/28/casa-en-palmilla-los-cabos-estudio-ignacio-urquiza-ana-paula-de-alba/",
       "https://www.dezeen.com/2026/06/29/billard-leece-partnership-wattle-building-childrens-hospital-sydney/",
       "https://www.dezeen.com/2026/06/29/joe-burke-leyton-house/",
       "https://www.dezeen.com/2026/06/29/a-teatro-and-balcony-studio-museum-tower-house-los-angeles/",
@@ -3577,7 +3576,8 @@
       "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/",
       "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
       "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/",
-      "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/"
+      "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
+      "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/"
     ],
     "archive_page": 2
   },
@@ -4425,10 +4425,10 @@
       "https://landezine.com/1-august-international-urban-project-award-2026/",
       "https://landezine.com/hacienda-by-surfacedesign/",
       "https://landezine.com/the-grand-voyeux-regional-nature-reserve-by-territoires/",
-      "https://landezine.com/lila-2020-square-maimat-by-emma-blanc-france/"
+      "https://landezine.com/lila-2020-square-maimat-by-emma-blanc-france/",
+      "https://landezine.com/qunli-national-urban-wetland-by-turenscape/"
     ],
     "queue_new": [
-      "https://landezine.com/qunli-national-urban-wetland-by-turenscape/",
       "https://landezine.com/park-am-gleisdreieck-iii-flaschenhals-by-atelier-loidl/",
       "https://landezine.com/public-park-of-de-panne-by-omgeving/",
       "https://landezine.com/new-old-market-square-nottingham-gustafson-porter/",
