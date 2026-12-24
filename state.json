@@ -134,9 +134,12 @@
       "https://leibal.com/interiors/house-with-rope-and-ladder/",
       "https://leibal.com/interiors/open-byre/",
       "https://leibal.com/interiors/highbury-hill-garden-studio/",
-      "https://leibal.com/interiors/tucker/"
+      "https://leibal.com/interiors/tucker/",
+      "https://leibal.com/interiors/agathes-farmhouse/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/dutch-barn-cornwall/"
+    ],
     "archive_page": 2
   },
   "leibal_int": {
@@ -581,9 +584,12 @@
       "https://leibal.com/interiors/gardiners-hill/",
       "https://leibal.com/interiors/cuba-apartment/",
       "https://leibal.com/interiors/gore-street-house/",
-      "https://leibal.com/interiors/the-altar/"
+      "https://leibal.com/interiors/the-altar/",
+      "https://leibal.com/interiors/agathes-farmhouse/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/dutch-barn-cornwall/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1188,7 +1194,8 @@
       "https://www.archdaily.com/911825/urban-refuge-studio-house-estudio-berzero-jaros",
       "https://www.archdaily.com/1041073/rockpool-architecture-saville-isaacs",
       "https://www.archdaily.com/994541/chromatic-house-anagram-architects",
-      "https://www.archdaily.com/1041135/old-residence-in-kitayama-td-atelier-plus-endo-shojiro-design"
+      "https://www.archdaily.com/1041135/old-residence-in-kitayama-td-atelier-plus-endo-shojiro-design",
+      "https://www.archdaily.com/994389/nostalgia-bluejae-house-creative-studio-unravel"
     ],
     "queue_new": [
       "https://www.archdaily.com/1041060/farmhouse-in-a-meadow-elliottarchitects",
@@ -2330,9 +2337,10 @@
       "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura",
       "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
       "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
-      "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura"
+      "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura",
+      "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos"
     ],
-    "archive_page": 310
+    "archive_page": 311
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2913,7 +2921,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/29/billard-leece-partnership-wattle-building-childrens-hospital-sydney/",
       "https://www.dezeen.com/2026/06/29/joe-burke-leyton-house/",
       "https://www.dezeen.com/2026/06/29/a-teatro-and-balcony-studio-museum-tower-house-los-angeles/",
       "https://www.dezeen.com/2026/06/30/meister-varma-architects-shilaya-cottage/",
@@ -3577,7 +3584,10 @@
       "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
       "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/",
       "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
-      "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/"
+      "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
+      "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/",
+      "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
+      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
     ],
     "archive_page": 2
   },
@@ -3862,7 +3872,9 @@
       "https://www.dezeen.com/2026/12/21/best-interiors-2026-review/",
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/"
+    ],
     "archive_page": 2
   },
   "landezine_play": {
@@ -4426,10 +4438,10 @@
       "https://landezine.com/hacienda-by-surfacedesign/",
       "https://landezine.com/the-grand-voyeux-regional-nature-reserve-by-territoires/",
       "https://landezine.com/lila-2020-square-maimat-by-emma-blanc-france/",
-      "https://landezine.com/qunli-national-urban-wetland-by-turenscape/"
+      "https://landezine.com/qunli-national-urban-wetland-by-turenscape/",
+      "https://landezine.com/park-am-gleisdreieck-iii-flaschenhals-by-atelier-loidl/"
     ],
     "queue_new": [
-      "https://landezine.com/park-am-gleisdreieck-iii-flaschenhals-by-atelier-loidl/",
       "https://landezine.com/public-park-of-de-panne-by-omgeving/",
       "https://landezine.com/new-old-market-square-nottingham-gustafson-porter/",
       "https://landezine.com/little-island-by-mnla/",
