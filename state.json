@@ -136,7 +136,8 @@
       "https://leibal.com/interiors/highbury-hill-garden-studio/",
       "https://leibal.com/interiors/tucker/",
       "https://leibal.com/interiors/agathes-farmhouse/",
-      "https://leibal.com/interiors/dutch-barn-cornwall/"
+      "https://leibal.com/interiors/dutch-barn-cornwall/",
+      "https://leibal.com/interiors/residence-prevert/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -585,9 +586,12 @@
       "https://leibal.com/interiors/gore-street-house/",
       "https://leibal.com/interiors/the-altar/",
       "https://leibal.com/interiors/agathes-farmhouse/",
-      "https://leibal.com/interiors/dutch-barn-cornwall/"
+      "https://leibal.com/interiors/dutch-barn-cornwall/",
+      "https://leibal.com/interiors/residence-prevert/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/martyrs/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1194,7 +1198,8 @@
       "https://www.archdaily.com/994541/chromatic-house-anagram-architects",
       "https://www.archdaily.com/1041135/old-residence-in-kitayama-td-atelier-plus-endo-shojiro-design",
       "https://www.archdaily.com/994389/nostalgia-bluejae-house-creative-studio-unravel",
-      "https://www.archdaily.com/1041060/farmhouse-in-a-meadow-elliottarchitects"
+      "https://www.archdaily.com/1041060/farmhouse-in-a-meadow-elliottarchitects",
+      "https://www.archdaily.com/994383/subtle-house-aslam-sham-architects"
     ],
     "queue_new": [
       "https://www.archdaily.com/1040489/trama-house-beatriz-henriques-arquitetura",
@@ -2340,9 +2345,10 @@
       "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects",
       "https://www.archdaily.com/1023226/phu-quoc-house-nh-village-architects",
       "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
-      "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia"
+      "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
+      "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten"
     ],
-    "archive_page": 311
+    "archive_page": 312
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2923,7 +2929,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/29/a-teatro-and-balcony-studio-museum-tower-house-los-angeles/",
       "https://www.dezeen.com/2026/06/30/meister-varma-architects-shilaya-cottage/",
       "https://www.dezeen.com/2026/06/30/top-houses-june-2026/",
       "https://www.dezeen.com/2026/07/01/five-architecture-design-events-july-dezeen-events-guide-2026/",
@@ -3874,7 +3879,7 @@
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
+      "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/"
     ],
     "archive_page": 2
   },
@@ -4441,10 +4446,10 @@
       "https://landezine.com/lila-2020-square-maimat-by-emma-blanc-france/",
       "https://landezine.com/qunli-national-urban-wetland-by-turenscape/",
       "https://landezine.com/park-am-gleisdreieck-iii-flaschenhals-by-atelier-loidl/",
-      "https://landezine.com/public-park-of-de-panne-by-omgeving/"
+      "https://landezine.com/public-park-of-de-panne-by-omgeving/",
+      "https://landezine.com/new-old-market-square-nottingham-gustafson-porter/"
     ],
     "queue_new": [
-      "https://landezine.com/new-old-market-square-nottingham-gustafson-porter/",
       "https://landezine.com/little-island-by-mnla/",
       "https://landezine.com/28-june-2-july-uia-world-congress-of-architects-2026-barcelona-programme/",
       "https://landezine.com/4-6-june-world-inequality-conference-launches-the-global-justice-report/",
@@ -4709,7 +4714,7 @@
       "https://landezine.com/panorama-park-by-hood-design-studio/",
       "https://landezine.com/cambridge-talks-2027-whats-in-a-type-calls-for-abstracts/"
     ],
-    "archive_page": 290
+    "archive_page": 295
   },
   "monstrum_projects": {
     "sent_urls": [
