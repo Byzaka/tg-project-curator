@@ -587,11 +587,10 @@
       "https://leibal.com/interiors/the-altar/",
       "https://leibal.com/interiors/agathes-farmhouse/",
       "https://leibal.com/interiors/dutch-barn-cornwall/",
-      "https://leibal.com/interiors/residence-prevert/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/residence-prevert/",
       "https://leibal.com/interiors/martyrs/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1199,10 +1198,10 @@
       "https://www.archdaily.com/1041135/old-residence-in-kitayama-td-atelier-plus-endo-shojiro-design",
       "https://www.archdaily.com/994389/nostalgia-bluejae-house-creative-studio-unravel",
       "https://www.archdaily.com/1041060/farmhouse-in-a-meadow-elliottarchitects",
-      "https://www.archdaily.com/994383/subtle-house-aslam-sham-architects"
+      "https://www.archdaily.com/994383/subtle-house-aslam-sham-architects",
+      "https://www.archdaily.com/1040489/trama-house-beatriz-henriques-arquitetura"
     ],
     "queue_new": [
-      "https://www.archdaily.com/1040489/trama-house-beatriz-henriques-arquitetura",
       "https://www.archdaily.com/1041142/reinterpreting-a-50-year-old-building-in-myeongnyun-dong-sukchulmok-plus-brbb-architects",
       "https://www.archdaily.com/1040934/bhoon-plus-house-anonym",
       "https://www.archdaily.com/1041196/shoreline-studio-norm-architects",
@@ -2346,7 +2345,12 @@
       "https://www.archdaily.com/1023226/phu-quoc-house-nh-village-architects",
       "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
       "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
-      "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten"
+      "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+      "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
+      "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos",
+      "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua",
+      "https://www.archdaily.com/1036677/forest-edge-house-mtd",
+      "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos"
     ],
     "archive_page": 312
   },
@@ -2929,7 +2933,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/30/meister-varma-architects-shilaya-cottage/",
       "https://www.dezeen.com/2026/06/30/top-houses-june-2026/",
       "https://www.dezeen.com/2026/07/01/five-architecture-design-events-july-dezeen-events-guide-2026/",
       "https://www.dezeen.com/2026/06/30/world-monuments-fund-irreplaceable-american-usa-250/",
@@ -3879,7 +3882,8 @@
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/"
+      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
+      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
     ],
     "archive_page": 2
   },
@@ -4447,10 +4451,10 @@
       "https://landezine.com/qunli-national-urban-wetland-by-turenscape/",
       "https://landezine.com/park-am-gleisdreieck-iii-flaschenhals-by-atelier-loidl/",
       "https://landezine.com/public-park-of-de-panne-by-omgeving/",
-      "https://landezine.com/new-old-market-square-nottingham-gustafson-porter/"
+      "https://landezine.com/new-old-market-square-nottingham-gustafson-porter/",
+      "https://landezine.com/little-island-by-mnla/"
     ],
     "queue_new": [
-      "https://landezine.com/little-island-by-mnla/",
       "https://landezine.com/28-june-2-july-uia-world-congress-of-architects-2026-barcelona-programme/",
       "https://landezine.com/4-6-june-world-inequality-conference-launches-the-global-justice-report/",
       "https://landezine.com/oerliker-park-zurich-by-studio-vulkan/",
