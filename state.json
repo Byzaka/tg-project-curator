@@ -588,7 +588,8 @@
       "https://leibal.com/interiors/agathes-farmhouse/",
       "https://leibal.com/interiors/dutch-barn-cornwall/",
       "https://leibal.com/interiors/residence-prevert/",
-      "https://leibal.com/interiors/martyrs/"
+      "https://leibal.com/interiors/martyrs/",
+      "https://leibal.com/interiors/hearth-light-apartment/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1199,7 +1200,8 @@
       "https://www.archdaily.com/994389/nostalgia-bluejae-house-creative-studio-unravel",
       "https://www.archdaily.com/1041060/farmhouse-in-a-meadow-elliottarchitects",
       "https://www.archdaily.com/994383/subtle-house-aslam-sham-architects",
-      "https://www.archdaily.com/1040489/trama-house-beatriz-henriques-arquitetura"
+      "https://www.archdaily.com/1040489/trama-house-beatriz-henriques-arquitetura",
+      "https://www.archdaily.com/994044/dockley-apartments-studio-woodroffe-papa"
     ],
     "queue_new": [
       "https://www.archdaily.com/1041142/reinterpreting-a-50-year-old-building-in-myeongnyun-dong-sukchulmok-plus-brbb-architects",
@@ -2350,9 +2352,11 @@
       "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos",
       "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua",
       "https://www.archdaily.com/1036677/forest-edge-house-mtd",
-      "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos"
+      "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
+      "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
+      "https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca"
     ],
-    "archive_page": 312
+    "archive_page": 313
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2933,7 +2937,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/06/30/top-houses-june-2026/",
       "https://www.dezeen.com/2026/07/01/five-architecture-design-events-july-dezeen-events-guide-2026/",
       "https://www.dezeen.com/2026/06/30/world-monuments-fund-irreplaceable-american-usa-250/",
       "https://www.dezeen.com/2026/07/01/dezeen-asus-ppa-awards-win-design-you-can-feel-exhibition/",
@@ -3596,7 +3599,10 @@
       "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
       "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/",
       "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
-      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
+      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
+      "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+      "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/"
     ],
     "archive_page": 2
   },
@@ -3882,8 +3888,9 @@
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
-      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
+      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+      "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
+      "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/"
     ],
     "archive_page": 2
   },
@@ -4452,10 +4459,10 @@
       "https://landezine.com/park-am-gleisdreieck-iii-flaschenhals-by-atelier-loidl/",
       "https://landezine.com/public-park-of-de-panne-by-omgeving/",
       "https://landezine.com/new-old-market-square-nottingham-gustafson-porter/",
-      "https://landezine.com/little-island-by-mnla/"
+      "https://landezine.com/little-island-by-mnla/",
+      "https://landezine.com/28-june-2-july-uia-world-congress-of-architects-2026-barcelona-programme/"
     ],
     "queue_new": [
-      "https://landezine.com/28-june-2-july-uia-world-congress-of-architects-2026-barcelona-programme/",
       "https://landezine.com/4-6-june-world-inequality-conference-launches-the-global-justice-report/",
       "https://landezine.com/oerliker-park-zurich-by-studio-vulkan/",
       "https://landezine.com/test-plot-by-terremoto/",
