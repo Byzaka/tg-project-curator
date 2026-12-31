@@ -596,9 +596,12 @@
       "https://leibal.com/interiors/treilhard-apartment/",
       "https://leibal.com/interiors/upper-east-side-townhouse/",
       "https://leibal.com/interiors/south-kensington-apartment/",
-      "https://leibal.com/interiors/baroneza-house/"
+      "https://leibal.com/interiors/baroneza-house/",
+      "https://leibal.com/interiors/hollywood-hills-residence/"
     ],
-    "queue_new": [],
+    "queue_new": [
+      "https://leibal.com/interiors/the-layered-rear-house/"
+    ],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1217,7 +1220,8 @@
       "https://www.archdaily.com/993581/well-tempered-house-green-sheep-collective",
       "https://www.archdaily.com/1041156/srila-house-wright-inspires",
       "https://www.archdaily.com/993391/binh-thuan-house-mia-design-studio",
-      "https://www.archdaily.com/1041225/casa-continua-studiotamat"
+      "https://www.archdaily.com/1041225/casa-continua-studiotamat",
+      "https://www.archdaily.com/993251/kgm2-house-micelle"
     ],
     "queue_new": [
       "https://www.archdaily.com/1041059/house-at-towns-edge-elliottarchitects",
@@ -2393,9 +2397,12 @@
       "https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects",
       "https://www.archdaily.com/1191119/las-tres-marias-claudio-rojas",
       "https://www.archdaily.com/1191026/prism-house-ps-pascali-semerdjian-arquitetos",
-      "https://www.archdaily.com/1190911/aayam-house-j-and-d-architects"
+      "https://www.archdaily.com/1190911/aayam-house-j-and-d-architects",
+      "https://www.archdaily.com/1036803/eira-do-cruzeiro-nova",
+      "https://www.archdaily.com/1191129/cardenal-building-sol-galliano",
+      "https://www.archdaily.com/1036575/falcon-ledge-residence-alterstudio-architecture"
     ],
-    "archive_page": 317
+    "archive_page": 318
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2978,7 +2985,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/07/01/clase-azuls-la-hacienda-jalisco-atelier-ars/",
       "https://www.dezeen.com/2026/07/02/mad-tengyun-center-tencent-headquarters-shenzhen/",
       "https://www.dezeen.com/2026/07/02/rua-studio-playdeck-davidson-prize/",
       "https://www.dezeen.com/2026/07/02/splitscape-residence-spacedna/",
@@ -3646,7 +3652,8 @@
       "https://www.dezeen.com/2026/12/30/most-significant-us-buildings-2026-review/",
       "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment/",
       "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
-      "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/"
+      "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
+      "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/"
     ],
     "archive_page": 2
   },
@@ -3932,9 +3939,9 @@
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
       "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
-      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
+      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
+      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
     ],
     "archive_page": 2
   },
@@ -4513,10 +4520,10 @@
       "https://landezine.com/31-july-ifla-europe-conference-2026-abstract-submission/",
       "https://landezine.com/im-letz-nafels-by-mavo/",
       "https://landezine.com/dont-miss-the-citiesalive-2026-future-proofing-new-york-with-green-infrastructure-conference-in-nyc-on-september-30-to-october-3-2026/",
-      "https://landezine.com/magic-international-kindergarten-by-zt-studio/"
+      "https://landezine.com/magic-international-kindergarten-by-zt-studio/",
+      "https://landezine.com/pathway-through-the-pinewood-of-la-algaida-by-acta/"
     ],
     "queue_new": [
-      "https://landezine.com/pathway-through-the-pinewood-of-la-algaida-by-acta/",
       "https://landezine.com/pedra-tosca-park-by-rcr/",
       "https://landezine.com/tank-park-by-landlab-nz/",
       "https://landezine.com/boca-de-la-mina-promenade-in-reus-by-batlleiroig/",
@@ -4771,7 +4778,11 @@
       "https://landezine.com/orlyplein-amsterdam-by-city-of-amsterdam-department-of-environmental-planning-and-sustainability/",
       "https://landezine.com/new-scape-issue-londons-calling-towards-a-future-proof-city/",
       "https://landezine.com/mill-19-by-ten-x-ten/",
-      "https://landezine.com/before-during-after-arsenal-paris-pavilion-by-wagon-landscaping/"
+      "https://landezine.com/before-during-after-arsenal-paris-pavilion-by-wagon-landscaping/",
+      "https://landezine.com/international-landscape-study-days-2027-powerscapes/",
+      "https://landezine.com/perreux-banks-by-base/",
+      "https://landezine.com/regenerative-roof-scorecard-added-to-lafs-benefits-toolkit/",
+      "https://landezine.com/ifla-africa-2027-conference-in-abuja-nigeria/"
     ],
     "archive_page": 295
   },
