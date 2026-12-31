@@ -595,11 +595,10 @@
       "https://leibal.com/interiors/sherbrooke/",
       "https://leibal.com/interiors/treilhard-apartment/",
       "https://leibal.com/interiors/upper-east-side-townhouse/",
-      "https://leibal.com/interiors/south-kensington-apartment/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/south-kensington-apartment/",
       "https://leibal.com/interiors/baroneza-house/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1217,10 +1216,10 @@
       "https://www.archdaily.com/1041196/shoreline-studio-norm-architects",
       "https://www.archdaily.com/993581/well-tempered-house-green-sheep-collective",
       "https://www.archdaily.com/1041156/srila-house-wright-inspires",
-      "https://www.archdaily.com/993391/binh-thuan-house-mia-design-studio"
+      "https://www.archdaily.com/993391/binh-thuan-house-mia-design-studio",
+      "https://www.archdaily.com/1041225/casa-continua-studiotamat"
     ],
     "queue_new": [
-      "https://www.archdaily.com/1041225/casa-continua-studiotamat",
       "https://www.archdaily.com/1041059/house-at-towns-edge-elliottarchitects",
       "https://www.archdaily.com/1041193/kerr-ssdh",
       "https://www.archdaily.com/1041277/casa-themis-sergio-sampaio-archi-plus-tectonica",
@@ -2391,7 +2390,10 @@
       "https://www.archdaily.com/1190733/project-residence-1916-minimalist-architecture-and-design-studio",
       "https://www.archdaily.com/1037201/mill-house-silverline",
       "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects",
-      "https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects"
+      "https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects",
+      "https://www.archdaily.com/1191119/las-tres-marias-claudio-rojas",
+      "https://www.archdaily.com/1191026/prism-house-ps-pascali-semerdjian-arquitetos",
+      "https://www.archdaily.com/1190911/aayam-house-j-and-d-architects"
     ],
     "archive_page": 317
   },
@@ -2976,7 +2978,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/07/02/green-lodge-stylus-architects-london-house-extension/",
       "https://www.dezeen.com/2026/07/01/clase-azuls-la-hacienda-jalisco-atelier-ars/",
       "https://www.dezeen.com/2026/07/02/mad-tengyun-center-tencent-headquarters-shenzhen/",
       "https://www.dezeen.com/2026/07/02/rua-studio-playdeck-davidson-prize/",
@@ -3644,7 +3645,8 @@
       "https://www.dezeen.com/2026/12/29/baird-architects-ellis-beauregard-foundation-maine/",
       "https://www.dezeen.com/2026/12/30/most-significant-us-buildings-2026-review/",
       "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment/",
-      "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/"
+      "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
+      "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/"
     ],
     "archive_page": 2
   },
@@ -3930,9 +3932,9 @@
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
       "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
-      "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/"
+      "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
+      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
     ],
     "archive_page": 2
   },
@@ -4510,10 +4512,10 @@
       "https://landezine.com/sao-jorge-castle/",
       "https://landezine.com/31-july-ifla-europe-conference-2026-abstract-submission/",
       "https://landezine.com/im-letz-nafels-by-mavo/",
-      "https://landezine.com/dont-miss-the-citiesalive-2026-future-proofing-new-york-with-green-infrastructure-conference-in-nyc-on-september-30-to-october-3-2026/"
+      "https://landezine.com/dont-miss-the-citiesalive-2026-future-proofing-new-york-with-green-infrastructure-conference-in-nyc-on-september-30-to-october-3-2026/",
+      "https://landezine.com/magic-international-kindergarten-by-zt-studio/"
     ],
     "queue_new": [
-      "https://landezine.com/magic-international-kindergarten-by-zt-studio/",
       "https://landezine.com/pathway-through-the-pinewood-of-la-algaida-by-acta/",
       "https://landezine.com/pedra-tosca-park-by-rcr/",
       "https://landezine.com/tank-park-by-landlab-nz/",
