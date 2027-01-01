@@ -597,11 +597,10 @@
       "https://leibal.com/interiors/upper-east-side-townhouse/",
       "https://leibal.com/interiors/south-kensington-apartment/",
       "https://leibal.com/interiors/baroneza-house/",
-      "https://leibal.com/interiors/hollywood-hills-residence/"
-    ],
-    "queue_new": [
+      "https://leibal.com/interiors/hollywood-hills-residence/",
       "https://leibal.com/interiors/the-layered-rear-house/"
     ],
+    "queue_new": [],
     "archive_page": 2
   },
   "archdaily_projects": {
@@ -1221,10 +1220,10 @@
       "https://www.archdaily.com/1041156/srila-house-wright-inspires",
       "https://www.archdaily.com/993391/binh-thuan-house-mia-design-studio",
       "https://www.archdaily.com/1041225/casa-continua-studiotamat",
-      "https://www.archdaily.com/993251/kgm2-house-micelle"
+      "https://www.archdaily.com/993251/kgm2-house-micelle",
+      "https://www.archdaily.com/1041059/house-at-towns-edge-elliottarchitects"
     ],
     "queue_new": [
-      "https://www.archdaily.com/1041059/house-at-towns-edge-elliottarchitects",
       "https://www.archdaily.com/1041193/kerr-ssdh",
       "https://www.archdaily.com/1041277/casa-themis-sergio-sampaio-archi-plus-tectonica",
       "https://www.archdaily.com/1040544/detached-house-in-the-la-reserva-neighborhood-bahia-blanca-vagon-arquitectura",
@@ -2400,7 +2399,9 @@
       "https://www.archdaily.com/1190911/aayam-house-j-and-d-architects",
       "https://www.archdaily.com/1036803/eira-do-cruzeiro-nova",
       "https://www.archdaily.com/1191129/cardenal-building-sol-galliano",
-      "https://www.archdaily.com/1036575/falcon-ledge-residence-alterstudio-architecture"
+      "https://www.archdaily.com/1036575/falcon-ledge-residence-alterstudio-architecture",
+      "https://www.archdaily.com/1191133/cv-house-winteri-arquitectura",
+      "https://www.archdaily.com/1191030/canoa-house-joao-gabriel-rosa-plus-marinna-alves-de-paula"
     ],
     "archive_page": 318
   },
@@ -2985,7 +2986,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/07/02/mad-tengyun-center-tencent-headquarters-shenzhen/",
       "https://www.dezeen.com/2026/07/02/rua-studio-playdeck-davidson-prize/",
       "https://www.dezeen.com/2026/07/02/splitscape-residence-spacedna/",
       "https://www.dezeen.com/2026/07/01/uns-korean-football-park-south-korea/",
@@ -3939,9 +3939,9 @@
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
       "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
-      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
+      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+      "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/"
     ],
     "archive_page": 2
   },
@@ -4521,10 +4521,10 @@
       "https://landezine.com/im-letz-nafels-by-mavo/",
       "https://landezine.com/dont-miss-the-citiesalive-2026-future-proofing-new-york-with-green-infrastructure-conference-in-nyc-on-september-30-to-october-3-2026/",
       "https://landezine.com/magic-international-kindergarten-by-zt-studio/",
-      "https://landezine.com/pathway-through-the-pinewood-of-la-algaida-by-acta/"
+      "https://landezine.com/pathway-through-the-pinewood-of-la-algaida-by-acta/",
+      "https://landezine.com/pedra-tosca-park-by-rcr/"
     ],
     "queue_new": [
-      "https://landezine.com/pedra-tosca-park-by-rcr/",
       "https://landezine.com/tank-park-by-landlab-nz/",
       "https://landezine.com/boca-de-la-mina-promenade-in-reus-by-batlleiroig/",
       "https://landezine.com/treasure-hill-by-casagrande-laboratory/",
