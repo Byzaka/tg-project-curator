@@ -139,7 +139,8 @@
       "https://leibal.com/interiors/dutch-barn-cornwall/",
       "https://leibal.com/interiors/residence-prevert/",
       "https://leibal.com/interiors/baroneza-house/",
-      "https://leibal.com/interiors/private-house-in-kaklebi/"
+      "https://leibal.com/interiors/private-house-in-kaklebi/",
+      "https://leibal.com/interiors/rosa-blanca/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -601,7 +602,8 @@
       "https://leibal.com/interiors/hollywood-hills-residence/",
       "https://leibal.com/interiors/the-layered-rear-house/",
       "https://leibal.com/interiors/private-house-in-kaklebi/",
-      "https://leibal.com/interiors/poly-cafe/"
+      "https://leibal.com/interiors/poly-cafe/",
+      "https://leibal.com/interiors/rosa-blanca/"
     ],
     "queue_new": [],
     "archive_page": 2
@@ -1226,7 +1228,8 @@
       "https://www.archdaily.com/993251/kgm2-house-micelle",
       "https://www.archdaily.com/1041059/house-at-towns-edge-elliottarchitects",
       "https://www.archdaily.com/992857/baron39-house-paco-oria-estudio",
-      "https://www.archdaily.com/1041193/kerr-ssdh"
+      "https://www.archdaily.com/1041193/kerr-ssdh",
+      "https://www.archdaily.com/992862/gueira-house-aste-arquitectura"
     ],
     "queue_new": [
       "https://www.archdaily.com/1041277/casa-themis-sergio-sampaio-archi-plus-tectonica",
@@ -2409,9 +2412,11 @@
       "https://www.archdaily.com/1035903/house-of-verdizela-estudio-amatam",
       "https://www.archdaily.com/1027961/lakeside-gallery-residence-atelier-echelle",
       "https://www.archdaily.com/996175/nau-house-muka-arquitectura",
-      "https://www.archdaily.com/1191146/planalto-house-grupo-crbn"
+      "https://www.archdaily.com/1191146/planalto-house-grupo-crbn",
+      "https://www.archdaily.com/1037082/cajui-house-laurent-troost-architectures",
+      "https://www.archdaily.com/1037584/the-avber-house-ofis-architects"
     ],
-    "archive_page": 319
+    "archive_page": 320
   },
   "archdaily_landscape": {
     "sent_urls": [
@@ -2994,7 +2999,6 @@
       "https://www.dezeen.com/2026/06/26/yvonne-kerzreho-school-complex-sam-architecture/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/07/01/uns-korean-football-park-south-korea/",
       "https://www.dezeen.com/2026/07/02/frank-gehry-performing-arts-venue-abu-dhabi-dezeen-agenda/",
       "https://www.dezeen.com/2026/07/02/theodore-roosevelt-presidential-library-snohetta-north-dakot/",
       "https://www.dezeen.com/2026/07/03/big-dymak-headquarters-denmark/",
@@ -3660,7 +3664,9 @@
       "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
       "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
       "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
-      "https://www.dezeen.com/2027/01/01/happy-new-year-2027/"
+      "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
+      "https://www.dezeen.com/2027/01/02/top-houses-december-2026/",
+      "https://www.dezeen.com/2027/01/02/soak-potting-shed-sauna/"
     ],
     "archive_page": 2
   },
@@ -3946,10 +3952,11 @@
       "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/"
     ],
     "queue_new": [
-      "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
       "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
       "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
-      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
+      "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
+      "https://www.dezeen.com/2027/01/02/sonico-bar-los-angeles-22re/",
+      "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
     ],
     "archive_page": 2
   },
@@ -4532,10 +4539,10 @@
       "https://landezine.com/pathway-through-the-pinewood-of-la-algaida-by-acta/",
       "https://landezine.com/pedra-tosca-park-by-rcr/",
       "https://landezine.com/tank-park-by-landlab-nz/",
-      "https://landezine.com/boca-de-la-mina-promenade-in-reus-by-batlleiroig/"
+      "https://landezine.com/boca-de-la-mina-promenade-in-reus-by-batlleiroig/",
+      "https://landezine.com/treasure-hill-by-casagrande-laboratory/"
     ],
     "queue_new": [
-      "https://landezine.com/treasure-hill-by-casagrande-laboratory/",
       "https://landezine.com/the-physic-garden-by-thorbjorn-andersson-with-sweco-architects/",
       "https://landezine.com/dwaalster-park-vijversburg-by-lola/",
       "https://landezine.com/hageveld-estate-by-hosper-landscape-architecture-and-urban-design/",
